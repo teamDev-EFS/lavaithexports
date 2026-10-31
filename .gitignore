@@ -1,0 +1,11 @@
+node_modules
+dist
+.ssr
+.env
+.env.local
+.env.*.local
+.netlify
+.DS_Store
+*.log
+.claude/
+.jetro/

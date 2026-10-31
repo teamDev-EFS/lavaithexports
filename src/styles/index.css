@@ -1,0 +1,196 @@
+@import 'tailwindcss';
+
+/*
+  Lavaith Exports design tokens.
+  Brand colours are sampled from the logo: navy #0B2A50, gold #BA8A44.
+  Radius rule: interactive controls are pills, cards are 1.75rem shells with 1.375rem cores,
+  inputs are 0.875rem. The Vedic palette is used only inside the Culture & Vedic Services area.
+*/
+@theme {
+  --color-navy-950: #061a33;
+  --color-navy-900: #0b2a50;
+  --color-navy-800: #12375f;
+  --color-navy-700: #1c4775;
+  --color-navy-600: #2d5c8f;
+  --color-navy-200: #c9d4e3;
+  --color-navy-100: #e5ebf3;
+  --color-navy-50: #f1f4f8;
+
+  --color-gold-700: #8e6529;
+  --color-gold-600: #a47838;
+  --color-gold-500: #ba8a44;
+  --color-gold-400: #cfa569;
+  --color-gold-300: #e2c597;
+  --color-gold-100: #f5ecdd;
+
+  --color-ink: #0e1b2c;
+  --color-muted: #536379;
+  --color-line: #dbe2eb;
+  --color-mist: #f3f5f8;
+  --color-paper: #fbfbfc;
+
+  --color-vedic-950: #2a0d10;
+  --color-vedic-900: #3f1519;
+  --color-vedic-800: #5a1e23;
+  --color-vedic-700: #7a2a30;
+  --color-saffron-500: #d9822b;
+  --color-saffron-400: #e79d52;
+  --color-vedic-50: #fbf3ec;
+
+  --font-sans: 'Manrope Variable', 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --animate-kenburns: kenburns 14s var(--ease-out-expo) both;
+
+  @keyframes kenburns {
+    from { transform: scale(1.12); }
+    to { transform: scale(1); }
+  }
+}
+
+@keyframes progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 7rem;
+  }
+
+  /* Scale the whole rem-based system up on large desktop monitors. */
+  @media (min-width: 1920px) {
+    html {
+      font-size: 106.25%;
+    }
+  }
+  @media (min-width: 2400px) {
+    html {
+      font-size: 118.75%;
+    }
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    /* Safety net against accidental sideways scrolling; clip keeps position: sticky working. */
+    overflow-x: hidden;
+    overflow-x: clip;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display text-navy-900;
+    overflow-wrap: break-word;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    @apply bg-gold-300 text-navy-950;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-gold-500;
+  }
+
+  img {
+    @apply select-none;
+  }
+
+  details > summary {
+    list-style: none;
+  }
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[82.5rem] px-5 sm:px-8 lg:px-10;
+  }
+
+  /* Double-bezel shell: a tinted tray holding a lighter core. */
+  .bezel {
+    @apply rounded-[1.75rem] bg-navy-900/[0.035] p-1.5 ring-1 ring-navy-900/[0.06];
+  }
+  .bezel-core {
+    @apply rounded-[1.375rem] bg-white shadow-[0_1px_0_rgba(255,255,255,0.8)_inset,0_24px_48px_-32px_rgba(11,42,80,0.28)];
+  }
+  .bezel-dark {
+    @apply rounded-[1.75rem] bg-white/[0.04] p-1.5 ring-1 ring-white/10;
+  }
+  .bezel-dark-core {
+    @apply rounded-[1.375rem] bg-navy-900/60 shadow-[0_1px_0_rgba(255,255,255,0.08)_inset];
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full px-3 py-1 text-[11px] font-semibold tracking-[0.2em] uppercase;
+  }
+
+  .prose-lavaith {
+    @apply text-[1.0625rem] leading-[1.8] text-ink/85;
+  }
+  .prose-lavaith h2 {
+    @apply mt-12 mb-4 text-3xl md:text-[2.125rem];
+  }
+  .prose-lavaith h3 {
+    @apply mt-8 mb-3 text-2xl;
+  }
+  .prose-lavaith p {
+    @apply mb-5;
+  }
+  .prose-lavaith ul {
+    @apply mb-6 space-y-2 pl-0;
+  }
+  .prose-lavaith ul li {
+    @apply relative pl-6;
+  }
+  .prose-lavaith ul li::before {
+    content: '';
+    @apply absolute top-[0.8em] left-0 h-px w-3 bg-gold-500;
+  }
+  .prose-lavaith strong {
+    @apply font-semibold text-navy-900;
+  }
+  .prose-lavaith a {
+    @apply text-navy-700 underline decoration-gold-400 underline-offset-4 hover:text-gold-700;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .scrollbar-none {
+    scrollbar-width: none;
+  }
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .mask-fade-x {
+    mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

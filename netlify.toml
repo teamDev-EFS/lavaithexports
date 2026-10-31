@@ -1,0 +1,43 @@
+# Lavaith Exports: Netlify configuration (static, prerendered, frontend only)
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Netlify Forms handles enquiries on Netlify. Set VITE_FORM_ENDPOINT in the
+  # Netlify UI instead if you prefer a third-party form service.
+  VITE_FORM_PROVIDER = "netlify"
+
+# Every route is prerendered to its own HTML file, so no SPA catch-all is needed.
+# Unknown URLs receive dist/404.html with a real 404 status.
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/brand/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
