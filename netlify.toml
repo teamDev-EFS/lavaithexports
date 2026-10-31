@@ -1,11 +1,15 @@
 # Lavaith Exports: Netlify configuration (static, prerendered, frontend only)
 
 [build]
-  command = "npm run build"
+  # Runs the normal build, or publishes a "temporarily unavailable" page when
+  # SITE_PAUSED=true is set in the Netlify UI (see scripts/netlify-build.mjs).
+  command = "node scripts/netlify-build.mjs"
   publish = "dist"
 
 [build.environment]
   NODE_VERSION = "22"
+  # To pause from code instead of the Netlify UI, uncomment, commit and push:
+  # SITE_PAUSED = "true"
   # Netlify Forms handles enquiries on Netlify. Set VITE_FORM_ENDPOINT in the
   # Netlify UI instead if you prefer a third-party form service.
   VITE_FORM_PROVIDER = "netlify"

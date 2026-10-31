@@ -15,6 +15,22 @@ Before the first deploy, confirm the live domain in `VITE_SITE_URL` (default `ht
 
 Netlify serves `dist/404.html` with a real 404 status for unknown URLs and applies the security and caching headers in `netlify.toml`.
 
+### Pausing the Netlify site
+
+The Netlify build runs `scripts/netlify-build.mjs`. When `SITE_PAUSED=true`, it skips the real build and publishes only a neutral "This website is temporarily unavailable" page (no site content, `noindex`, other URLs return 404).
+
+To pause:
+
+1. Netlify > **Project configuration > Environment variables**: add `SITE_PAUSED` with value `true`.
+2. **Deploys > Trigger deploy > Deploy site**. The paused page is live within a minute.
+3. Optional, to avoid paying for further builds: **Project configuration > Build & deploy > Continuous deployment > Stop builds**.
+
+To resume: delete `SITE_PAUSED` (or set it to `false`), activate builds again if you stopped them, then **Trigger deploy**.
+
+Pausing from code instead: uncomment `SITE_PAUSED = "true"` in `netlify.toml`, commit and push. Values in `netlify.toml` override the Netlify UI, so remove the line again to resume.
+
+Hostinger and local builds use `npm run build` and are never affected by this switch.
+
 ## 2. Hostinger (Apache shared hosting)
 
 1. Create a `.env` file from `.env.example`. For working email delivery of forms on Hostinger, set `VITE_FORM_ENDPOINT` (for example a Formspree form URL, or `https://api.web3forms.com/submit` with `VITE_FORM_ACCESS_KEY`). Without it, forms open the visitor's email app, and WhatsApp sending works either way.
