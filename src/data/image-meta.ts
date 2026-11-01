@@ -1,5 +1,8 @@
 // Generated from src/assets/images. Dimensions are the large rendition; '-sm' files are 720px wide.
 export const IMAGE_META = {
+  "wooden-spinning-tops": { w: 1600, h: 1066, alt: "Three handmade wooden spinning tops on a white background" },
+  "wooden-toy-vehicles": { w: 1600, h: 892, alt: "Colourful wooden toy vehicles on a wooden table" },
+  "wooden-elephant-toy": { w: 1200, h: 1800, alt: "Handmade wooden elephant toy on a rainbow stacker" },
   "hero-garlic-bulbs": { w: 2400, h: 1600, alt: "Whole garlic bulbs on a wooden board against a dark background" },
   "garlic-basket-market": { w: 1600, h: 1066, alt: "Fresh white garlic bulbs piled in a basket at a market" },
   "garlic-bulbs-rustic": { w: 1400, h: 2105, alt: "Garlic bulbs and cloves on a rustic wooden table" },
@@ -15,9 +18,7 @@ export const IMAGE_META = {
   "celestial-globe": { w: 1200, h: 1800, alt: "Vintage celestial globe showing the constellations" },
   "compass-on-india-map": { w: 1200, h: 1800, alt: "Compass resting on a map of India" },
   "spices-on-spoons-marble": { w: 1800, h: 1200, alt: "Turmeric, chilli and paprika on spoons over white marble" },
-  "wooden-figurines-karnataka": { w: 1600, h: 1066, alt: "Rows of hand-painted Indian wooden figurines" },
   "painted-wooden-toys": { w: 1600, h: 900, alt: "Brightly painted traditional Indian wooden figures" },
-  "wooden-toy-figurines": { w: 1200, h: 971, alt: "Hand-painted Indian wooden toy figurines" },
   "amla-freshly-picked-bowl": { w: 1200, h: 1600, alt: "A bowl of freshly picked amla held over farm soil" },
   "amla-in-wicker-basket": { w: 1600, h: 2134, alt: "Fresh amla, the Indian gooseberry, in a wicker basket" },
   "amla-indian-gooseberry": { w: 1600, h: 1126, alt: "Amla, the Indian gooseberry, growing on a branch" },

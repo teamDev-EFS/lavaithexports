@@ -54,5 +54,5 @@ Alongside our export business, we arrange traditional Vedic Pooja ceremonies, Ve
 #VedicPooja #VedicAstrology #Vastu #VastuShastra #Pooja
 
 **Post 5 (wooden toys)**
-Traditional hand-painted wooden dolls, figurines and toys made by Indian craftspeople, for retailers, gift shops and importers. Designs, finishes and toy-safety requirements are confirmed for your market.
+Traditional handmade wooden toys, from spinning tops to animals and vehicles, made by Indian craftspeople for retailers, gift shops and importers. Designs, finishes and toy-safety requirements are confirmed for your market.
 #WoodenToys #IndianHandicrafts #Handmade #CraftsOfIndia #LavaithExports

@@ -260,7 +260,7 @@ export const PRODUCTS: Product[] = [
     slug: 'wooden-toys',
     category: 'indian-handicrafts',
     name: 'Wooden Toys',
-    summary: 'Traditional hand-painted wooden toys and figurines made by Indian craftspeople.',
+    summary: 'Traditional handmade wooden toys, from spinning tops to animals and vehicles, made by Indian craftspeople.',
     description: [
       'India has a long tradition of wooden toy making, with regional styles known for smooth turned shapes, hand-painted details and bright natural colours. Our planned range may include figurines, dolls, animals, spinning tops, stacking and pull-along toys, depending on sourcing and availability.',
       'Toys are subject to safety rules in most markets. Materials, finishes and paints, age grading, labelling and any test reports your market requires are confirmed with you before order confirmation.',
@@ -269,7 +269,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Toy and gift retail', 'Museum and souvenir shops', 'Home décor'],
     confirmAtEnquiry: ['Designs and photographs', 'Dimensions', 'Wood, paints and finishes', 'Toy-safety requirements', 'Order quantities', 'Packing'],
     note: 'Toy-safety standards differ by destination market. We confirm the applicable requirements and documents with you before an order is placed.',
-    images: ['wooden-figurines-karnataka', 'wooden-toy-figurines'],
+    images: ['wooden-spinning-tops', 'wooden-toy-vehicles', 'wooden-elephant-toy'],
     seoTitle: 'Indian Wooden Toys: Hand-Painted Traditional Toys',
     seoDescription:
       'Traditional hand-painted Indian wooden toys, figurines and dolls for retailers and importers. Designs, finishes and toy-safety requirements confirmed per order.',
