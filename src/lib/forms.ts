@@ -28,7 +28,7 @@ const provider: 'endpoint' | 'netlify' | 'mailto' = endpoint
 const SUBJECTS: Record<FormName, string> = {
   quote: 'Quote request',
   contact: 'Website enquiry',
-  vedic: 'Culture & Vedic Services enquiry',
+  vedic: 'Vedic Pooja, Astrology & Vastu enquiry',
 };
 
 const LABELS: Record<string, string> = {
@@ -84,7 +84,7 @@ function subjectFor(form: FormName, data: Record<string, string>) {
 const WHATSAPP_TITLES: Record<FormName, string> = {
   quote: 'Quote request for Lavaith Exports',
   contact: 'Enquiry for Lavaith Exports',
-  vedic: 'Culture & Vedic Services enquiry',
+  vedic: 'Vedic Pooja, Astrology & Vastu enquiry',
 };
 
 /** Formats an enquiry as a readable WhatsApp message. */

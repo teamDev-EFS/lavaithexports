@@ -27,7 +27,7 @@ import { ButtonLink, TextLink } from '../components/ui/Button';
 import { ProductCard } from '../components/product/ProductCard';
 import { QuoteForm } from '../components/forms/QuoteForm';
 import { CATEGORIES, categoryPath, featuredProducts, productsIn, type CategorySlug } from '../data/products';
-import { PROCESS_STEPS, VEDIC_PATH, WHY_LAVAITH } from '../data/content';
+import { NAV_SERVICES, PROCESS_STEPS, VEDIC_PATH, WHY_LAVAITH } from '../data/content';
 import { INSIGHTS } from '../data/insights';
 import { SITE } from '../config/site';
 import { Seo, organizationLd, websiteLd } from '../lib/seo';
@@ -94,10 +94,10 @@ function Heritage() {
       <div className="container-x grid items-center gap-16 lg:grid-cols-12 lg:gap-12">
         <Reveal className="relative lg:col-span-6">
           <div className="overflow-hidden rounded-[1.75rem]">
-            <Img name="farmer-working-field" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/5] w-full object-cover md:aspect-[5/5]" />
+            <Img name="green-farmland-india" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/5] w-full object-cover md:aspect-[5/5]" />
           </div>
           <div className="absolute -right-4 -bottom-12 hidden w-52 overflow-hidden rounded-[1.375rem] ring-8 ring-paper md:block lg:-right-10 lg:w-60">
-            <Img name="wheat-ears-at-sunset" sizes="240px" className="aspect-[3/4] w-full object-cover" />
+            <Img name="onions-at-harvest" sizes="240px" className="aspect-[3/4] w-full object-cover" />
           </div>
         </Reveal>
         <div className="lg:col-span-5 lg:col-start-8">
@@ -302,9 +302,9 @@ function VedicBand() {
           <span className="eyebrow bg-saffron-500/15 text-saffron-400 ring-1 ring-saffron-400/30">
             <Sparkle size={12} weight="fill" /> A separate service
           </span>
-          <h2 className="mt-7 text-[2.5rem] leading-[1.08] text-white md:text-[3.5rem]">Culture &amp; Vedic Services</h2>
+          <h2 className="mt-7 text-[2.5rem] leading-[1.08] text-white md:text-[3.5rem]">Vedic Pooja, Astrology &amp; Vastu</h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/80">
-            Alongside our export business, we offer Vedic Pooja, Vedic Astrology and Vastu guidance for people who seek traditional Indian practices.
+            Alongside our export business, we arrange traditional Vedic Pooja ceremonies, Vedic Astrology consultations and Vastu guidance for homes and workplaces.
           </p>
           <div className="mt-10">
             <ButtonLink to={VEDIC_PATH} variant="vedic" size="lg">
@@ -314,12 +314,17 @@ function VedicBand() {
         </Reveal>
         <Reveal delay={0.1} className="self-end lg:col-span-4 lg:col-start-9">
           <ul className="space-y-4">
-            {['Vedic Pooja', 'Vedic Astrology', 'Vastu Guidance'].map((s) => (
-              <li key={s} className="flex items-center justify-between rounded-full bg-white/6 py-3 pr-3 pl-6 ring-1 ring-white/12 backdrop-blur-sm">
-                <span className="font-display text-2xl">{s}</span>
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-saffron-500/20 text-saffron-400">
-                  <Leaf size={16} />
-                </span>
+            {NAV_SERVICES.vedic.map((s) => (
+              <li key={s.to}>
+                <Link
+                  to={s.to}
+                  className="flex items-center justify-between rounded-full bg-white/6 py-3 pr-3 pl-6 ring-1 ring-white/12 backdrop-blur-sm transition-colors hover:bg-white/12"
+                >
+                  <span className="font-display text-2xl">{s.label}</span>
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-saffron-500/20 text-saffron-400">
+                    <Leaf size={16} />
+                  </span>
+                </Link>
               </li>
             ))}
           </ul>

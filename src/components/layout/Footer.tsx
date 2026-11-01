@@ -19,7 +19,7 @@ const ENQUIRY_LINKS = [
   { label: 'Request a Quote', to: '/request-a-quote' },
   { label: 'Export Enquiries', to: '/export-services' },
   { label: 'Contact Us', to: '/contact' },
-  { label: 'Culture & Vedic Services', to: VEDIC_PATH },
+  { label: 'Vedic Pooja, Astrology & Vastu', to: VEDIC_PATH },
 ];
 
 export function Footer() {
@@ -57,7 +57,6 @@ export function Footer() {
       <div className="container-x relative grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <img src="/brand/lavaith-logo-light.webp" alt={SITE.legalName} width={440} height={351} loading="lazy" className="h-auto w-44" />
-          <p className="mt-6 max-w-xs font-display text-xl italic text-gold-300">{SITE.tagline}</p>
           <ul className="mt-8 space-y-3 text-sm text-white/75">
             <li>
               <a href={`mailto:${SITE.email}`} className="flex items-center gap-3 transition-colors hover:text-white">

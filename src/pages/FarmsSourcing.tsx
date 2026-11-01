@@ -27,9 +27,9 @@ const SOURCES: Array<{ title: string; text: string; image: ImageName; span: stri
     span: 'lg:col-span-5',
   },
   {
-    title: 'Made by artisans and weavers',
-    text: 'Handicrafts and handloom textiles from the communities whose skills and traditions they carry.',
-    image: 'handloom-weaving',
+    title: 'Made by India’s artisans',
+    text: 'Handicrafts, wooden toys and handloom textiles from the communities whose skills and traditions they carry.',
+    image: 'painted-wooden-toys',
     span: 'lg:col-span-5',
   },
 ];
@@ -51,7 +51,7 @@ export default function FarmsSourcing() {
         jsonLd={[breadcrumbLd(crumbs)]}
       />
       <PageHero
-        image="farmer-working-field"
+        image="farmland-at-sunrise"
         crumbs={crumbs}
         title="Our farms & sourcing"
         intro="A transparent account of where our products come from: how they are grown, sourced, processed and prepared for your market."
@@ -72,7 +72,7 @@ export default function FarmsSourcing() {
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5 lg:col-start-8">
             <div className="overflow-hidden rounded-[1.75rem]">
-              <Img name="farmer-portrait-field" sizes="(min-width: 1024px) 40vw, 100vw" className="aspect-[4/5] w-full object-cover" />
+              <Img name="village-farmland" sizes="(min-width: 1024px) 40vw, 100vw" className="aspect-[4/5] w-full object-cover" />
             </div>
           </Reveal>
         </div>

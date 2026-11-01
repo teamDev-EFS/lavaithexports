@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 import { AnimatePresence, m, useReducedMotion } from 'motion/react';
 import { CaretDown, EnvelopeSimple, InstagramLogo, Sparkle, WhatsappLogo } from '@phosphor-icons/react';
 import { CATEGORIES, categoryPath } from '../../data/products';
-import { NAV_COMPANY, NAV_PRIMARY, VEDIC_PATH } from '../../data/content';
+import { NAV_COMPANY, NAV_PRIMARY, NAV_SERVICES, VEDIC_PATH, VEDIC_TITLE } from '../../data/content';
 import { SITE, whatsappHref } from '../../config/site';
 import { ButtonLink } from '../ui/Button';
 import { Logo } from './Header';
@@ -14,6 +14,7 @@ const EASE = [0.32, 0.72, 0, 1] as const;
 export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
   const reduce = useReducedMotion();
   const [productsOpen, setProductsOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
 
   useEffect(() => {
     if (!open) return;
@@ -111,8 +112,43 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                   ) : null}
                 </AnimatePresence>
               </m.li>
+              <m.li {...item(5)}>
+                <button
+                  type="button"
+                  onClick={() => setServicesOpen((v) => !v)}
+                  aria-expanded={servicesOpen}
+                  className="flex w-full items-center justify-between py-2 font-display text-[2.1rem] leading-tight"
+                >
+                  Services
+                  <CaretDown size={22} className={cn('transition-transform duration-500', servicesOpen && 'rotate-180')} />
+                </button>
+                <AnimatePresence initial={false}>
+                  {servicesOpen ? (
+                    <m.ul
+                      initial={{ opacity: 0, y: -6 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, transition: { duration: 0.15 } }}
+                      transition={{ duration: 0.4, ease: EASE }}
+                      className="mt-1 mb-3 space-y-2 border-l border-white/15 pl-4"
+                    >
+                      <li>
+                        <Link to={NAV_SERVICES.export.to} onClick={onClose} className="text-base text-gold-300">
+                          {NAV_SERVICES.export.label}
+                        </Link>
+                      </li>
+                      {NAV_SERVICES.vedic.map((v) => (
+                        <li key={v.to}>
+                          <Link to={v.to} onClick={onClose} className="text-base text-white/80">
+                            {v.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </m.ul>
+                  ) : null}
+                </AnimatePresence>
+              </m.li>
               {links.slice(4).map((l, i) => (
-                <m.li key={l.to} {...item(i + 5)}>
+                <m.li key={l.to} {...item(i + 6)}>
                   <Link to={l.to} onClick={onClose} className="block py-2 font-display text-[2.1rem] leading-tight text-white">
                     {l.label}
                   </Link>
@@ -129,7 +165,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
                 onClick={onClose}
                 className="flex h-14 items-center justify-center gap-2 rounded-full text-[0.95rem] font-semibold text-saffron-400 ring-1 ring-saffron-400/40"
               >
-                <Sparkle size={15} weight="fill" /> Culture & Vedic Services
+                <Sparkle size={15} weight="fill" /> {VEDIC_TITLE}
               </Link>
             </m.div>
             <m.div {...item(11)} className="mt-8 flex flex-col gap-3 text-sm text-white/75">

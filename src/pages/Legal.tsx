@@ -102,7 +102,7 @@ export function Terms() {
         Food and other products may be subject to product-specific and country-specific rules. Buyers are responsible for confirming that products and
         any claims are permitted in their destination market. We work with buyers to verify requirements before confirming shipments.
       </p>
-      <h2>Culture &amp; Vedic Services</h2>
+      <h2>Vedic Pooja, Astrology &amp; Vastu</h2>
       <p>
         Vedic Pooja, Vedic Astrology and Vastu services are offered as traditional practices and guidance. They are not a substitute for professional,
         medical, legal, financial, structural or safety advice.

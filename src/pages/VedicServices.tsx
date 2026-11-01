@@ -11,7 +11,7 @@ import { cn } from '../lib/cn';
 
 const crumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Culture & Vedic Services', path: VEDIC_PATH },
+  { name: 'Vedic Pooja, Astrology & Vastu', path: VEDIC_PATH },
 ];
 
 const STEPS = [
@@ -24,23 +24,23 @@ export default function VedicServices() {
   return (
     <div className="bg-vedic-50">
       <Seo
-        title="Culture & Vedic Services: Pooja, Astrology & Vastu"
+        title="Vedic Pooja, Astrology & Vastu Services"
         description="Traditional Vedic Pooja services, Vedic Astrology consultations and Vastu guidance for homes and offices, offered by Lavaith Exports LLP as a separate culture-based service."
         path={VEDIC_PATH}
         jsonLd={[breadcrumbLd(crumbs)]}
       />
       <PageHero
         tone="vedic"
-        image="diya-lighting-ceremony"
+        image="havan-ceremony"
         crumbs={crumbs}
         title={
           <>
-            Culture &amp;
+            Vedic Pooja,
             <br />
-            <em className="text-saffron-400">Vedic Services</em>
+            <em className="text-saffron-400">Astrology &amp; Vastu</em>
           </>
         }
-        intro="Vedic Pooja, Vedic Astrology and Vastu guidance for people who seek traditional Indian practices, offered separately from our export business."
+        intro="Traditional Vedic Pooja ceremonies, Vedic Astrology consultations and Vastu guidance, offered separately from our export business."
       >
         <ButtonAnchor href="#vedic-enquiry" variant="vedic" size="lg">
           Make an Enquiry

@@ -3,14 +3,14 @@ import { Link, NavLink, useLocation } from 'react-router';
 import { AnimatePresence, m, useReducedMotion } from 'motion/react';
 import { CaretDown, EnvelopeSimple, InstagramLogo, MapPin, Phone, Sparkle, WhatsappLogo } from '@phosphor-icons/react';
 import { CATEGORIES, productsIn, categoryPath, productPath } from '../../data/products';
-import { NAV_COMPANY, NAV_PRIMARY, VEDIC_PATH } from '../../data/content';
+import { NAV_COMPANY, NAV_PRIMARY, NAV_SERVICES, VEDIC_PATH, VEDIC_TITLE } from '../../data/content';
 import { SITE, telHref, whatsappHref } from '../../config/site';
 import { cn } from '../../lib/cn';
 import { ButtonLink, TextLink } from '../ui/Button';
 import { Img } from '../ui/Img';
 import { MobileMenu } from './MobileMenu';
 
-type Panel = 'company' | 'products' | null;
+type Panel = 'company' | 'products' | 'services' | null;
 const EASE = [0.32, 0.72, 0, 1] as const;
 
 export function Logo({ light, className }: { light: boolean; className?: string }) {
@@ -101,7 +101,6 @@ export function Header() {
               </span>
             </div>
             <div className="flex items-center gap-5">
-              <span className="font-display text-[0.95rem] italic text-gold-300">{SITE.tagline}</span>
               {SITE.whatsapp ? (
                 <a href={whatsappHref('Hello Lavaith Exports, I would like to make an enquiry.')} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Lavaith Exports" className="transition-colors hover:text-white">
                   <WhatsappLogo size={16} />
@@ -146,6 +145,15 @@ export function Header() {
                 className={navText}
                 onEnter={() => openPanel('products')}
                 onToggle={() => setPanel(panel === 'products' ? null : 'products')}
+                solid={solid}
+              />
+              <NavButton
+                label="Services"
+                active={isActive([NAV_SERVICES.export.to, VEDIC_PATH])}
+                open={panel === 'services'}
+                className={navText}
+                onEnter={() => openPanel('services')}
+                onToggle={() => setPanel(panel === 'services' ? null : 'services')}
                 solid={solid}
               />
               {NAV_PRIMARY.map((item) => (
@@ -214,7 +222,7 @@ export function Header() {
                 className="absolute inset-x-5 top-full mt-3 hidden origin-top sm:inset-x-8 lg:inset-x-10 xl:block"
               >
                 <div className="mx-auto max-w-[77.5rem] bezel bg-white/40 backdrop-blur-xl">
-                  <div className="bezel-core p-8">{panel === 'products' ? <ProductsPanel /> : <CompanyPanel />}</div>
+                  <div className="bezel-core p-8">{panel === 'products' ? <ProductsPanel /> : panel === 'services' ? <ServicesPanel /> : <CompanyPanel />}</div>
                 </div>
               </m.div>
             ) : null}
@@ -291,7 +299,7 @@ function ProductsPanel() {
       </div>
       <Link to="/request-a-quote" className="group relative col-span-3 overflow-hidden rounded-[1.125rem]">
         <Img
-          name="dehydrated-white-onion-flakes-and-powder"
+          name="hero-garlic-bulbs"
           sizes="320px"
           className="h-full min-h-[16rem] w-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
         />
@@ -319,10 +327,41 @@ function CompanyPanel() {
         ))}
       </ul>
       <div className="col-span-4 flex items-center gap-5 rounded-[1.125rem] bg-navy-900 p-5 text-white">
-        <Img name="farmer-portrait-field" sizes="120px" className="h-28 w-24 shrink-0 rounded-[0.875rem] object-cover" />
+        <Img name="village-farmland" sizes="120px" className="h-28 w-24 shrink-0 rounded-[0.875rem] object-cover" />
         <p className="font-display text-xl leading-snug">
           Our journey begins in Kesur, Madhya Pradesh, with a family connection to farming.
         </p>
+      </div>
+    </div>
+  );
+}
+
+function ServicesPanel() {
+  return (
+    <div className="grid grid-cols-12 gap-6">
+      <Link
+        to={NAV_SERVICES.export.to}
+        className="group col-span-4 flex flex-col justify-between rounded-[1.125rem] bg-navy-900 p-6 text-white transition-colors hover:bg-navy-800"
+      >
+        <span className="font-display text-[1.6rem] leading-tight">{NAV_SERVICES.export.label}</span>
+        <span className="mt-3 block text-[0.875rem] leading-relaxed text-white/70">{NAV_SERVICES.export.description}</span>
+        <span className="mt-6 text-sm font-semibold text-gold-300">Explore export services</span>
+      </Link>
+      <div className="col-span-8 rounded-[1.125rem] bg-vedic-50 p-6 ring-1 ring-vedic-800/10">
+        <Link to={VEDIC_PATH} className="flex items-center gap-2 font-display text-[1.6rem] leading-tight text-vedic-900 hover:text-vedic-700">
+          <Sparkle size={16} weight="fill" className="text-saffron-500" />
+          {VEDIC_TITLE}
+        </Link>
+        <ul className="mt-4 grid grid-cols-3 gap-3">
+          {NAV_SERVICES.vedic.map((item) => (
+            <li key={item.to}>
+              <Link to={item.to} className="block h-full rounded-[0.875rem] bg-white p-4 ring-1 ring-vedic-800/10 transition-colors hover:ring-saffron-500/50">
+                <span className="font-display text-[1.25rem] leading-tight text-vedic-900">{item.label}</span>
+                <span className="mt-1.5 block text-[0.8125rem] leading-relaxed text-muted">{item.description}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   );

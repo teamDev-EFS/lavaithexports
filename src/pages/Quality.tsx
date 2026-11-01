@@ -38,7 +38,7 @@ export default function Quality() {
         jsonLd={[breadcrumbLd(crumbs)]}
       />
       <PageHero
-        image="dehydrated-pink-onion-flakes-and-powder"
+        image="spices-on-spoons-marble"
         crumbs={crumbs}
         title="Quality & compliance"
         intro="Quality begins with a clear specification. We agree the details with you first, then work to deliver exactly what was agreed."
@@ -76,7 +76,7 @@ export default function Quality() {
               The documents for each shipment depend on the product and destination. We confirm the list with you at quotation stage.
             </p>
             <div className="mt-10 hidden overflow-hidden rounded-[1.75rem] lg:block">
-              <Img name="warehouse-dispatch" sizes="40vw" className="aspect-[4/3] w-full object-cover" />
+              <Img name="container-port-cranes" sizes="40vw" className="aspect-[4/3] w-full object-cover" />
             </div>
           </Reveal>
           <ul className="grid content-start gap-3 sm:grid-cols-2 lg:col-span-6 lg:col-start-7">

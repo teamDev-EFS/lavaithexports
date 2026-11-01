@@ -7,13 +7,22 @@ export const NAV_COMPANY = [
 ];
 
 export const NAV_PRIMARY = [
-  { label: 'Export Services', to: '/export-services' },
   { label: 'Gallery', to: '/gallery' },
   { label: 'Insights', to: '/insights' },
   { label: 'Contact', to: '/contact' },
 ];
 
 export const VEDIC_PATH = '/culture-and-vedic-services';
+export const VEDIC_TITLE = 'Vedic Pooja, Astrology & Vastu';
+
+export const NAV_SERVICES = {
+  export: { label: 'Export Services', to: '/export-services', description: 'Enquiries, samples, packaging, documents and shipping' },
+  vedic: [
+    { label: 'Vedic Pooja', to: `${VEDIC_PATH}#vedic-pooja`, description: 'Ceremonies for festivals, housewarming and auspicious occasions' },
+    { label: 'Vedic Astrology', to: `${VEDIC_PATH}#vedic-astrology`, description: 'Consultations rooted in Vedic astrology traditions' },
+    { label: 'Vastu Guidance', to: `${VEDIC_PATH}#vastu-guidance`, description: 'Traditional guidance for homes, offices and spaces' },
+  ],
+};
 
 export const WHY_LAVAITH = [
   {
@@ -154,60 +163,49 @@ export const VEDIC_SERVICES = [
     id: 'vedic-pooja',
     title: 'Vedic Pooja Services',
     text: 'We facilitate traditional Vedic Pooja services for selected occasions and ceremonies, such as festivals, housewarming and other auspicious events. The ritual, arrangements, language, location or online format, and availability can be discussed in advance.',
-    image: 'puja-thali' as ImageName,
+    image: 'priest-performing-havan' as ImageName,
     points: ['Festivals and auspicious occasions', 'Housewarming (Griha Pravesh)', 'In person or online, by arrangement'],
   },
   {
     id: 'vedic-astrology',
     title: 'Vedic Astrology Consultations',
     text: 'Our astrology service offers consultations based on Vedic astrology traditions for individuals seeking a traditional perspective on life questions and important decisions. The scope, information required and consultation format will be explained before an appointment is confirmed.',
-    image: 'night-sky-stars' as ImageName,
+    image: 'celestial-globe' as ImageName,
     points: ['Traditional Jyotish perspective', 'Scope explained in advance', 'Consultation format agreed with you'],
   },
   {
     id: 'vastu-guidance',
     title: 'Vastu Guidance',
     text: 'We offer Vastu-based guidance for homes, offices and other spaces, drawing on principles associated with Vastu Shastra. Recommendations are shared as traditional guidance and should be considered alongside practical, structural, safety and professional requirements.',
-    image: 'palace-arches-courtyard' as ImageName,
+    image: 'compass-on-india-map' as ImageName,
     points: ['Homes and apartments', 'Offices and business spaces', 'Shared as traditional guidance'],
   },
 ];
 
-export type GalleryGroup = 'Product samples' | 'Fields & farming' | 'Spices & ingredients' | 'Crafts & textiles' | 'Logistics';
+export type GalleryGroup = 'Onion & garlic' | 'Fields & farming' | 'Spices & ingredients' | 'Crafts & toys' | 'Vedic services';
 
 export const GALLERY: Array<{ image: ImageName; group: GalleryGroup; caption: string }> = [
-  { image: 'dehydrated-white-onion-flakes-and-powder', group: 'Product samples', caption: 'Dehydrated white onion flakes and powder' },
-  { image: 'dehydrated-pink-onion-flakes-and-powder', group: 'Product samples', caption: 'Dehydrated pink onion flakes and powder' },
-  { image: 'dehydrated-garlic-powder', group: 'Product samples', caption: 'Dehydrated garlic powder' },
-  { image: 'dehydrated-garlic-flakes', group: 'Product samples', caption: 'Dehydrated garlic flakes' },
-  { image: 'dehydrated-white-onion-flakes', group: 'Product samples', caption: 'Dehydrated white onion flakes' },
-  { image: 'dehydrated-white-onion-samples', group: 'Product samples', caption: 'White onion flakes and powder samples' },
+  { image: 'dried-garlic-pieces', group: 'Onion & garlic', caption: 'Garlic pieces' },
+  { image: 'hero-garlic-bulbs', group: 'Onion & garlic', caption: 'Whole garlic bulbs' },
+  { image: 'red-onions-indian-market', group: 'Onion & garlic', caption: 'Fresh red onions' },
+  { image: 'garlic-basket-market', group: 'Onion & garlic', caption: 'Garlic at market' },
+  { image: 'onions-at-harvest', group: 'Fields & farming', caption: 'Onions at harvest' },
+  { image: 'green-farmland-india', group: 'Fields & farming', caption: 'Farmland in rural India' },
   { image: 'wheat-field-aerial', group: 'Fields & farming', caption: 'Ripe wheat from above' },
-  { image: 'farmer-working-field', group: 'Fields & farming', caption: 'Preparing the land' },
-  { image: 'wheat-ears-at-sunset', group: 'Fields & farming', caption: 'Wheat at harvest time' },
-  { image: 'farmer-portrait-field', group: 'Fields & farming', caption: 'The people behind every harvest' },
+  { image: 'farmland-at-sunrise', group: 'Fields & farming', caption: 'Fields at sunrise' },
   { image: 'turmeric-powder-and-roots', group: 'Spices & ingredients', caption: 'Turmeric root and powder' },
-  { image: 'indian-spice-market', group: 'Spices & ingredients', caption: 'Ground spices at market' },
+  { image: 'spices-on-spoons-marble', group: 'Spices & ingredients', caption: 'Ground Indian spices' },
   { image: 'moringa-leaf-powder', group: 'Spices & ingredients', caption: 'Moringa leaf powder' },
   { image: 'amla-in-wicker-basket', group: 'Spices & ingredients', caption: 'Amla, the Indian gooseberry' },
-  { image: 'amla-freshly-picked-bowl', group: 'Fields & farming', caption: 'Freshly picked amla' },
-  { image: 'whole-spices-flat-lay', group: 'Spices & ingredients', caption: 'Whole and ground spices' },
-  { image: 'hero-handloom-silk-sarees', group: 'Crafts & textiles', caption: 'Handwoven silk sarees' },
-  { image: 'handloom-weaving', group: 'Crafts & textiles', caption: 'Weaving on a handloom' },
-  { image: 'potter-shaping-clay', group: 'Crafts & textiles', caption: 'Shaping clay on the wheel' },
-  { image: 'brass-bells-handicraft', group: 'Crafts & textiles', caption: 'Handcrafted brass bells' },
-  { image: 'pottery-hands-monochrome', group: 'Crafts & textiles', caption: 'An artisan at work' },
-  { image: 'handmade-clay-pots', group: 'Crafts & textiles', caption: 'Handmade clay pots' },
-  { image: 'grain-and-spice-sacks', group: 'Logistics', caption: 'Produce ready for trade' },
-  { image: 'warehouse-dispatch', group: 'Logistics', caption: 'Preparing goods for dispatch' },
-  { image: 'container-port-cranes', group: 'Logistics', caption: 'Container port at dusk' },
-  { image: 'truck-loaded-with-sacks', group: 'Logistics', caption: 'Produce on the move' },
+  { image: 'wheat-flour-in-bowl', group: 'Spices & ingredients', caption: 'Wheat flour (atta)' },
+  { image: 'painted-wooden-toys', group: 'Crafts & toys', caption: 'Hand-painted wooden figures' },
+  { image: 'wooden-figurines-karnataka', group: 'Crafts & toys', caption: 'Hand-painted wooden toys' },
+  { image: 'brass-bells-handicraft', group: 'Crafts & toys', caption: 'Handcrafted brass bells' },
+  { image: 'potter-shaping-clay', group: 'Crafts & toys', caption: 'Shaping clay on the wheel' },
+  { image: 'hero-handloom-silk-sarees', group: 'Crafts & toys', caption: 'Handwoven silk sarees' },
+  { image: 'havan-ceremony', group: 'Vedic services', caption: 'Havan ceremony' },
+  { image: 'ganesh-puja-setup', group: 'Vedic services', caption: 'Ganesh puja' },
+  { image: 'brass-oil-lamps', group: 'Vedic services', caption: 'Brass oil lamps' },
 ];
 
-export const GALLERY_GROUPS: GalleryGroup[] = [
-  'Product samples',
-  'Fields & farming',
-  'Spices & ingredients',
-  'Crafts & textiles',
-  'Logistics',
-];
+export const GALLERY_GROUPS: GalleryGroup[] = ['Onion & garlic', 'Fields & farming', 'Spices & ingredients', 'Crafts & toys', 'Vedic services'];

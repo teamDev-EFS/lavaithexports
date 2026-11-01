@@ -7,9 +7,7 @@ import { CATEGORIES, PRODUCTS, categoryPath, productPath } from './data/products
 import { INSIGHTS } from './data/insights';
 import { SITE } from './config/site';
 
-/** Used by scripts/prerender.mjs at build time only. Waits for lazy routes to resolve. */
-export async function render(url: string) {
-  const collector: HeadCollector = {};
+async function prerenderHtml(url: string, collector: HeadCollector) {
   const { prelude } = await prerenderToNodeStream(
     <StrictMode>
       <HeadCollectorProvider value={collector}>
@@ -18,9 +16,19 @@ export async function render(url: string) {
         </StaticRouter>
       </HeadCollectorProvider>
     </StrictMode>,
+    // React outlines completed boundaries larger than ~12.8 KB into hidden segments swapped in by
+    // script. Static pages should carry their content inline, so never outline.
+    { progressiveChunkSize: Number.POSITIVE_INFINITY },
   );
   let html = '';
   for await (const chunk of prelude) html += typeof chunk === 'string' ? chunk : Buffer.from(chunk).toString('utf8');
+  return html;
+}
+
+/** Used by scripts/prerender.mjs at build time only. Waits for lazy routes to resolve. */
+export async function render(url: string) {
+  const collector: HeadCollector = {};
+  const html = await prerenderHtml(url, collector);
   return { html, head: collector.data ? renderHead(collector.data) : '' };
 }
 

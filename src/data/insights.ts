@@ -25,7 +25,7 @@ export const INSIGHTS: Insight[] = [
     topic: 'Buying guide',
     date: '2026-10-20',
     readMinutes: 5,
-    image: 'warehouse-dispatch',
+    image: 'garlic-basket-market',
     body: [
       {
         type: 'p',
@@ -80,7 +80,7 @@ export const INSIGHTS: Insight[] = [
     topic: 'Ingredients',
     date: '2026-10-08',
     readMinutes: 4,
-    image: 'dehydrated-pink-onion-flakes-and-powder',
+    image: 'red-onions-indian-market',
     body: [
       {
         type: 'p',
@@ -94,7 +94,7 @@ export const INSIGHTS: Insight[] = [
       { type: 'h2', text: 'White or pink onion' },
       {
         type: 'p',
-        text: 'White onion generally gives a lighter colour, which many seasoning and sauce applications prefer. Pink or red onion varieties give a warmer tone and a slightly different flavour profile. Our sample photographs show both, as flakes and as powder, so buyers can see the visual difference.',
+        text: 'White onion generally gives a lighter colour, which many seasoning and sauce applications prefer. Pink or red onion varieties give a warmer tone and a slightly different flavour profile.',
       },
       { type: 'h2', text: 'Parameters worth agreeing' },
       {
@@ -164,48 +164,44 @@ export const INSIGHTS: Insight[] = [
     ],
   },
   {
-    slug: 'handloom-sarees-a-buyers-introduction',
-    title: 'Handloom sarees: a buyer’s introduction to India’s weaving traditions',
+    slug: 'turmeric-for-importers-fingers-powder-and-curcumin',
+    title: 'Turmeric for importers: fingers, powder and curcumin',
     excerpt:
-      'What sets handloom apart, how fabric choices affect a range, and the details to request when sourcing handwoven sarees for retail or wholesale.',
-    topic: 'Textiles',
+      'Whole fingers or ground powder, and why curcumin, the test method and packaging belong in your specification from the first enquiry.',
+    topic: 'Ingredients',
     date: '2026-09-10',
     readMinutes: 4,
-    image: 'handloom-weaving',
+    image: 'turmeric-fingers-and-powder',
     body: [
       {
         type: 'p',
-        text: 'A handloom saree is woven on a loom operated by hand rather than by motor. The process is slower and the output smaller, but it allows weavers to create intricate patterns and textures, and small irregularities become part of the character of each piece. India has one of the richest handloom traditions in the world, with distinct regional styles.',
+        text: 'Turmeric is the dried rhizome of Curcuma longa, and India is by far the world’s largest producer. For importers, the useful questions are less about origin and more about form, colour strength and how quality will be measured for each lot.',
       },
-      { type: 'h2', text: 'Regional traditions' },
+      { type: 'h2', text: 'Fingers or powder' },
       {
         type: 'p',
-        text: 'Many regions have a weaving identity of their own. Madhya Pradesh alone is home to Chanderi and Maheshwari weaving, both known for fine, lightweight fabrics. Elsewhere, Varanasi is associated with Banarasi silk brocades and Kanchipuram in Tamil Nadu with heavy silk sarees. Each tradition differs in yarn, motif, border construction and weight.',
+        text: 'Whole dried fingers suit buyers who grind locally, blend to their own recipes or want a form that keeps well in storage. Powder suits direct use in spice blends, food processing and retail packs. If you need powder, agree the mesh size as well as the grade.',
       },
-      { type: 'h2', text: 'Fabric choices' },
+      { type: 'h2', text: 'Curcumin is the number most buyers ask about' },
+      {
+        type: 'p',
+        text: 'Curcumin is the main colouring compound in turmeric. Its level varies with variety, growing region and processing, so it should be written into the specification and confirmed by testing rather than assumed. Agree the test method too: spectrophotometric and HPLC methods can report different values for the same sample.',
+      },
+      { type: 'h2', text: 'What to specify' },
       {
         type: 'ul',
         items: [
-          'Cotton: breathable and comfortable for daily wear and warm climates.',
-          'Silk: lustrous and rich in colour, often chosen for occasions and festive collections.',
-          'Blends: combinations such as silk-cotton balance drape, sheen, weight and price.',
-        ],
-      },
-      { type: 'h2', text: 'What to request from a supplier' },
-      {
-        type: 'ul',
-        items: [
-          'Clear photographs of the actual pieces, including border and pallu details',
-          'Fabric composition and weaving details',
-          'Dimensions, including length with or without blouse piece',
-          'Colour options and how closely repeat orders can match',
-          'Care instructions',
-          'Order quantities and lead times, which vary with the complexity of the weave',
+          'Form: whole fingers or powder, and the mesh size for powder',
+          'Curcumin specification and the test method used',
+          'Moisture and colour expectations',
+          'Microbiological and residue parameters required in your market',
+          'Packaging, liners and required shelf life',
+          'Documents for each lot, such as a certificate of analysis where agreed',
         ],
       },
       {
         type: 'p',
-        text: 'Because handloom production depends on individual weavers, lead times and exact repeatability differ from machine-made textiles. Building those expectations into your planning leads to better outcomes for buyers and weavers alike.',
+        text: 'With these points settled before the first order, every following lot can be checked against the same written standard, which makes repeat business simple for both sides.',
       },
     ],
   },

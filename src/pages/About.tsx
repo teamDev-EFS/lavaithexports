@@ -26,7 +26,7 @@ export default function About() {
     <>
       <Seo
         title="About Us: Our Family-Farm Story"
-        description="Lavaith Exports LLP, led by Director Megha Devmurar, is an India-based export venture rooted in a family farming tradition in Kesur, Madhya Pradesh. Our story, mission, vision and values."
+        description="Lavaith Exports LLP, led by Director Manohar Mahant, is an India-based export venture rooted in a family farming tradition in Kesur, Madhya Pradesh. Our story, mission, vision and values."
         path="/about"
         jsonLd={[organizationLd(), breadcrumbLd(crumbs)]}
       />
@@ -35,12 +35,12 @@ export default function About() {
         crumbs={crumbs}
         title={
           <>
-            Indian roots,
+            From Indian Roots
             <br />
-            <em className="text-gold-300">global relationships</em>
+            <em className="text-gold-300">to Global Routes</em>
           </>
         }
-        intro="An India-based export venture built on a simple idea: India’s produce, flavours and craft traditions deserve to reach the world through dependable, professional trade."
+        intro="Connecting the richness of India’s farms, flavours and craftsmanship with markets around the world."
       />
 
       <section className="py-24 md:py-36">
@@ -153,7 +153,7 @@ export default function About() {
                 <h2 className="text-[2.5rem] leading-[1.08] md:text-[3.5rem]">The values we work by</h2>
               </Reveal>
               <Reveal delay={0.1} className="mt-10 hidden overflow-hidden rounded-[1.75rem] lg:block">
-                <Img name="farmer-portrait-field" sizes="30vw" className="aspect-[4/5] w-full object-cover" />
+                <Img name="village-farmland" sizes="30vw" className="aspect-[4/5] w-full object-cover" />
               </Reveal>
             </div>
           </div>
@@ -172,11 +172,11 @@ export default function About() {
         <div className="container-x grid items-center gap-14 lg:grid-cols-12">
           <Reveal className="lg:col-span-6">
             <div className="overflow-hidden rounded-[1.75rem]">
-              <Img name="diya-in-hands" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/3] w-full object-cover object-[50%_35%]" />
+              <Img name="ganesh-puja-setup" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/3] w-full object-cover" />
             </div>
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5 lg:col-start-8">
-            <h2 className="text-[2.25rem] leading-[1.1] md:text-[3rem]">Culture and tradition, offered separately</h2>
+            <h2 className="text-[2.25rem] leading-[1.1] md:text-[3rem]">Vedic Pooja, Astrology &amp; Vastu, offered separately</h2>
             <p className="mt-6 text-lg leading-relaxed text-ink/80">
               Alongside our export activities, we provide a separate range of culture-based services: Vedic Pooja, Vedic Astrology and Vastu guidance,
               for people who seek traditional Indian spiritual practices.
@@ -187,7 +187,7 @@ export default function About() {
             </p>
             <div className="mt-9">
               <ButtonLink to={VEDIC_PATH} variant="outline">
-                Culture &amp; Vedic Services
+                Vedic Pooja, Astrology &amp; Vastu
               </ButtonLink>
             </div>
           </Reveal>

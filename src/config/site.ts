@@ -37,7 +37,7 @@ export const SITE = {
     instagram: clean(env.VITE_SOCIAL_INSTAGRAM) || 'https://www.instagram.com/lavaith_exports/',
     facebook: clean(env.VITE_SOCIAL_FACEBOOK),
   },
-  director: { name: 'Megha Devmurar', title: 'Director' },
+  director: { name: 'Manohar Mahant', title: 'Director' },
   instagramHandle: 'lavaith_exports',
   logo: '/brand/lavaith-logo.png',
   ogImage: '/og-image.jpg',

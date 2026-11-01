@@ -76,7 +76,7 @@ export function ContactForm() {
         label="What is your enquiry about?"
         required
         placeholder="Select a topic"
-        options={['Product availability', 'Samples', 'Partnership or supply', 'Culture & Vedic Services', 'Something else']}
+        options={['Product availability', 'Samples', 'Partnership or supply', 'Vedic Pooja, Astrology & Vastu', 'Something else']}
         error={errors.topic?.message}
         {...register('topic', requiredText('Please choose a topic.'))}
       />

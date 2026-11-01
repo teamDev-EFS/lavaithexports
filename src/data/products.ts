@@ -65,7 +65,7 @@ export const CATEGORIES: Category[] = [
     short: 'Onion, garlic, moringa and amla powders',
     intro:
       'Dehydrated onion and garlic powders, moringa leaf powder and amla powder in convenient ingredient formats for food processing and selected applications.',
-    image: 'dehydrated-white-onion-flakes-and-powder',
+    image: 'red-onions-indian-market',
     seoTitle: 'Dehydrated Onion, Garlic, Moringa & Amla Powder Supplier',
     seoDescription:
       'Dehydrated onion powder, dehydrated garlic powder, moringa powder and amla powder from India. Grade, mesh size, packaging and documents discussed at enquiry.',
@@ -73,13 +73,13 @@ export const CATEGORIES: Category[] = [
   {
     slug: 'indian-handicrafts',
     name: 'Indian Handicrafts',
-    short: 'Decorative and craft products',
+    short: 'Decorative crafts and wooden toys',
     intro:
-      'Decorative pieces, brassware, wooden articles, textiles and other craft products that reflect the skills and design traditions of communities across India.',
+      'Decorative pieces, brassware, wooden articles, traditional wooden toys and other craft products that reflect the skills and design traditions of communities across India.',
     image: 'potter-shaping-clay',
-    seoTitle: 'Indian Handicrafts for Importers & Retailers',
+    seoTitle: 'Indian Handicrafts & Wooden Toys for Importers',
     seoDescription:
-      'Enquire about Indian handicrafts including brassware, wooden articles, decorative pieces and textiles. Photographs, dimensions and order quantities on request.',
+      'Enquire about Indian handicrafts and traditional wooden toys, including brassware, wooden articles and decorative pieces. Photographs, dimensions and order quantities on request.',
   },
   {
     slug: 'handloom-sarees',
@@ -102,18 +102,12 @@ export const PRODUCTS: Product[] = [
     summary: 'The familiar savoury character of onion in a convenient, easy-to-handle powder.',
     description: [
       'Dehydrated onion powder offers the familiar savoury character of onion in a convenient, easy-to-handle format. It can be suitable for seasoning blends, snack foods, sauces, soups and other food-processing applications, depending on the buyer’s specifications.',
-      'Our samples include white onion and pink onion, in both flake and powder form. Product grade, mesh size, moisture parameters, packaging and available documentation can be discussed during enquiry.',
+      'White and pink (red) onion varieties can be discussed, as powder or flakes subject to availability. Product grade, mesh size, moisture parameters, packaging and available documentation can be discussed during enquiry.',
     ],
     formats: ['White onion powder', 'Pink onion powder', 'Flakes, subject to availability'],
     applications: ['Seasoning blends', 'Snack foods', 'Sauces and soups', 'Food processing'],
     confirmAtEnquiry: ['Product grade', 'Mesh size', 'Moisture parameters', 'Packaging', 'Available documentation'],
-    images: [
-      'dehydrated-white-onion-flakes-and-powder',
-      'dehydrated-pink-onion-flakes-and-powder',
-      'dehydrated-white-onion-flakes',
-      'dehydrated-white-onion-samples',
-    ],
-    samplePhotos: true,
+    images: ['red-onions-indian-market', 'onions-at-harvest'],
     seoTitle: 'Dehydrated Onion Powder Exporter from India',
     seoDescription:
       'Dehydrated white and pink onion powder and flakes for seasoning blends, snacks, sauces and soups. Grade, mesh size, moisture and packaging agreed per order.',
@@ -130,8 +124,7 @@ export const PRODUCTS: Product[] = [
     formats: ['Garlic powder', 'Garlic flakes, subject to availability'],
     applications: ['Spice blends', 'Seasonings', 'Sauces', 'Snacks', 'Prepared foods'],
     confirmAtEnquiry: ['Available formats', 'Technical specifications', 'Packaging', 'Documentation'],
-    images: ['dehydrated-garlic-powder', 'dehydrated-garlic-flakes'],
-    samplePhotos: true,
+    images: ['dried-garlic-pieces', 'garlic-basket-market', 'garlic-bulbs-rustic'],
     seoTitle: 'Dehydrated Garlic Powder Exporter from India',
     seoDescription:
       'Dehydrated garlic powder and flakes for spice blends, seasonings, sauces, snacks and prepared foods. Formats and technical specifications confirmed per order.',
@@ -264,6 +257,24 @@ export const PRODUCTS: Product[] = [
       'Indian handicrafts for importers and retailers, including brassware, wooden articles, decorative pieces and textiles. Photographs and dimensions on request.',
   },
   {
+    slug: 'wooden-toys',
+    category: 'indian-handicrafts',
+    name: 'Wooden Toys',
+    summary: 'Traditional hand-painted wooden toys and figurines made by Indian craftspeople.',
+    description: [
+      'India has a long tradition of wooden toy making, with regional styles known for smooth turned shapes, hand-painted details and bright natural colours. Our planned range may include figurines, dolls, animals, spinning tops, stacking and pull-along toys, depending on sourcing and availability.',
+      'Toys are subject to safety rules in most markets. Materials, finishes and paints, age grading, labelling and any test reports your market requires are confirmed with you before order confirmation.',
+    ],
+    formats: ['Figurines and dolls', 'Animals and pull-along toys', 'Spinning tops', 'Stacking and educational toys'],
+    applications: ['Toy and gift retail', 'Museum and souvenir shops', 'Home décor'],
+    confirmAtEnquiry: ['Designs and photographs', 'Dimensions', 'Wood, paints and finishes', 'Toy-safety requirements', 'Order quantities', 'Packing'],
+    note: 'Toy-safety standards differ by destination market. We confirm the applicable requirements and documents with you before an order is placed.',
+    images: ['wooden-figurines-karnataka', 'wooden-toy-figurines'],
+    seoTitle: 'Indian Wooden Toys: Hand-Painted Traditional Toys',
+    seoDescription:
+      'Traditional hand-painted Indian wooden toys, figurines and dolls for retailers and importers. Designs, finishes and toy-safety requirements confirmed per order.',
+  },
+  {
     slug: 'handloom-sarees',
     category: 'handloom-sarees',
     name: 'Handloom Sarees',
@@ -275,7 +286,7 @@ export const PRODUCTS: Product[] = [
     formats: ['Cotton', 'Silk', 'Blended fabrics'],
     applications: ['Traditional designs', 'Contemporary designs', 'Boutique and wholesale ranges'],
     confirmAtEnquiry: ['Fabric composition', 'Weaving details', 'Dimensions', 'Colours', 'Care instructions', 'Order quantities'],
-    images: ['hero-handloom-silk-sarees', 'handloom-weaving'],
+    images: ['hero-handloom-silk-sarees'],
     seoTitle: 'Indian Handloom Sarees: Cotton, Silk & Blends',
     seoDescription:
       'Handwoven Indian sarees in cotton, silk and blended fabrics, traditional and contemporary. Fabric, weaving details and order quantities shared on request.',
@@ -305,6 +316,7 @@ export const FEATURED_PRODUCT_SLUGS = [
   'amla-powder',
   'wheat-flour-atta',
   'indian-handicrafts',
+  'wooden-toys',
 ];
 
 export const featuredProducts = () =>
