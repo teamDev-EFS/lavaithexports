@@ -1,5 +1,6 @@
 // Generated from src/assets/images. Dimensions are the large rendition; '-sm' files are 720px wide.
 export const IMAGE_META = {
+  "director-manohar-mahant": { w: 1272, h: 1237, alt: "Manohar Mahant, Director of Lavaith Exports LLP, standing in a green farm field" },
   "wooden-spinning-tops": { w: 1600, h: 1066, alt: "Three handmade wooden spinning tops on a white background" },
   "wooden-toy-vehicles": { w: 1600, h: 892, alt: "Colourful wooden toy vehicles on a wooden table" },
   "wooden-elephant-toy": { w: 1200, h: 1800, alt: "Handmade wooden elephant toy on a rainbow stacker" },

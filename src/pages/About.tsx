@@ -105,24 +105,22 @@ export default function About() {
       <section aria-labelledby="leadership-title" className="py-24 md:py-32">
         <div className="container-x grid items-center gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
-            <div className="bezel">
-              <div className="relative overflow-hidden rounded-[1.375rem] bg-navy-900 p-8 text-white md:p-10">
-                <div className="pointer-events-none absolute -top-24 -right-24 h-64 w-64 rounded-full bg-gold-500/15 blur-3xl" aria-hidden />
-                <span
-                  aria-hidden
-                  className="relative flex h-24 w-24 items-center justify-center rounded-full font-display text-4xl text-gold-300 ring-1 ring-gold-400/50"
-                >
-                  {SITE.director.name
-                    .split(' ')
-                    .map((part) => part[0])
-                    .join('')}
-                </span>
-                <p className="relative mt-8 font-display text-[2.4rem] leading-tight text-white">{SITE.director.name}</p>
-                <p className="relative mt-1 text-[0.8125rem] font-semibold tracking-[0.16em] text-gold-300 uppercase">
-                  {SITE.director.title}, {SITE.legalName}
-                </p>
+            <figure className="bezel">
+              <div className="relative overflow-hidden rounded-[1.375rem] bg-navy-900">
+                <Img
+                  name="director-manohar-mahant"
+                  sizes="(min-width: 1024px) 40vw, 100vw"
+                  className="aspect-[4/5] w-full object-cover object-[56%_center]"
+                />
+                <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,26,51,0)_45%,rgba(6,26,51,0.92)_100%)]" aria-hidden />
+                <figcaption className="absolute inset-x-0 bottom-0 p-6 text-white sm:p-8 md:p-10">
+                  <p className="font-display text-[2rem] leading-tight text-white sm:text-[2.4rem]">{SITE.director.name}</p>
+                  <p className="mt-1 text-[0.8125rem] font-semibold tracking-[0.16em] text-gold-300 uppercase">
+                    {SITE.director.title}, {SITE.legalName}
+                  </p>
+                </figcaption>
               </div>
-            </div>
+            </figure>
           </Reveal>
           <Reveal delay={0.08} className="lg:col-span-6 lg:col-start-7">
             <h2 id="leadership-title" className="text-[2.5rem] leading-[1.08] md:text-[3.25rem]">
