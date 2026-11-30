@@ -34,7 +34,7 @@ export const IMAGE_META = {
   "product-moringa-powder": { w: 736, h: 736, alt: "Moringa leaf powder in a wooden bowl surrounded by fresh leaves" },
   "product-wheat-flour-scoops": { w: 600, h: 900, alt: "Wooden scoops of wheat flour with wheat ears and grains" },
   "product-turmeric-mortar": { w: 720, h: 1612, alt: "Turmeric powder in a wooden mortar with fresh turmeric roots" },
-  "product-garlic-flakes-sack": { w: 736, h: 414, alt: "Dehydrated garlic flakes spilling from a jute sack beside a garlic bulb" },
+  "product-garlic-powder-scoop": { w: 675, h: 1200, alt: "Garlic powder in a wooden scoop with whole garlic bulbs and cloves" },
   "product-onion-powder": { w: 735, h: 490, alt: "Bowl of dehydrated onion powder with onions and a jar of onion powder" },
   "garlic-flakes-on-board": { w: 736, h: 552, alt: "Garlic bulbs and dehydrated garlic flakes on a wooden board" },
   "category-handloom-weaving": { w: 736, h: 736, alt: "Handloom with colourful sarees in a village weaving shed" },

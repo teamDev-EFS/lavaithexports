@@ -124,7 +124,7 @@ export const PRODUCTS: Product[] = [
     formats: ['Garlic powder', 'Garlic flakes, subject to availability'],
     applications: ['Spice blends', 'Seasonings', 'Sauces', 'Snacks', 'Prepared foods'],
     confirmAtEnquiry: ['Available formats', 'Technical specifications', 'Packaging', 'Documentation'],
-    images: ['product-garlic-flakes-sack', 'product-garlic-slices'],
+    images: ['product-garlic-powder-scoop', 'product-garlic-slices'],
     seoTitle: 'Dehydrated Garlic Powder Exporter India',
     seoDescription:
       'Dehydrated garlic powder and flakes for spice blends, seasonings, sauces, snacks and prepared foods. Formats and technical specifications confirmed per order.',
