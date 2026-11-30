@@ -3,8 +3,8 @@ import { PageHero } from '../components/ui/PageHero';
 import { Reveal } from '../components/ui/Reveal';
 import { TextLink } from '../components/ui/Button';
 import { ProductCard } from '../components/product/ProductCard';
-import { CATEGORIES, categoryPath, productsIn } from '../data/products';
-import { Seo, breadcrumbLd } from '../lib/seo';
+import { CATEGORIES, PRODUCTS, categoryPath, productPath, productsIn } from '../data/products';
+import { Seo, breadcrumbLd, itemListLd } from '../lib/seo';
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -15,10 +15,11 @@ export default function Products() {
   return (
     <>
       <Seo
-        title="Products: Indian Commodities, Spices, Powders, Crafts & Sarees"
-        description="Explore Lavaith Exports products: wheat and wheat flour, turmeric and Indian spices, dehydrated onion and garlic powder, moringa and amla powder, handicrafts and handloom sarees."
+        title="Indian Spices, Powders & Wheat Exporter"
+        description="Indian wheat and atta, turmeric and spices, dehydrated onion and garlic powder, moringa and amla powder, handicrafts and handloom sarees for importers."
+        keywords={['Indian spices exporter', 'dehydrated onion powder supplier', 'garlic powder exporter India', 'turmeric exporter', 'wheat flour atta exporter', 'moringa powder supplier', 'amla powder', 'handloom sarees wholesale', 'Indian handicrafts exporter', 'buy from India']}
         path="/products"
-        jsonLd={[breadcrumbLd(crumbs)]}
+        jsonLd={[breadcrumbLd(crumbs), itemListLd('Lavaith Exports products', PRODUCTS.map((p) => ({ name: p.name, path: productPath(p) })))]}
       />
       <PageHero
         image="hero-spice-spoon-and-jars"

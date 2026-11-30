@@ -25,8 +25,9 @@ export default function About() {
   return (
     <>
       <Seo
-        title="About Us: Our Family-Farm Story"
-        description="Lavaith Exports LLP, led by Director Manohar Mahant, is an India-based export venture rooted in a family farming tradition in Kesur, Madhya Pradesh. Our story, mission, vision and values."
+        title="About Us: Family-Farm Indian Exporter"
+        description="Lavaith Exports LLP, led by Director Manohar Mahant, is an Indian export company rooted in a family farm in Kesur, Madhya Pradesh. Our story and values."
+        keywords={['about Lavaith Exports', 'Indian exporter Madhya Pradesh', 'Kesur exporter', 'family farm exporter India', 'Manohar Mahant']}
         path="/about"
         jsonLd={[organizationLd(), breadcrumbLd(crumbs)]}
       />

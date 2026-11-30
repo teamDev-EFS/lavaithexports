@@ -6,7 +6,7 @@ import { ButtonAnchor } from '../components/ui/Button';
 import { VedicForm } from '../components/forms/VedicForm';
 import { VEDIC_PATH, VEDIC_SERVICES } from '../data/content';
 import { SITE } from '../config/site';
-import { Seo, breadcrumbLd } from '../lib/seo';
+import { Seo, breadcrumbLd, serviceLd } from '../lib/seo';
 import { cn } from '../lib/cn';
 
 const crumbs = [
@@ -25,9 +25,10 @@ export default function VedicServices() {
     <div className="bg-vedic-50">
       <Seo
         title="Vedic Pooja, Astrology & Vastu Services"
-        description="Traditional Vedic Pooja services, Vedic Astrology consultations and Vastu guidance for homes and offices, offered by Lavaith Exports LLP as a separate culture-based service."
+        description="Vedic Pooja services, Vedic Astrology consultations and Vastu guidance for homes and offices, offered by Lavaith Exports LLP separately from exports."
+        keywords={['Vedic pooja services', 'Vedic astrology consultation', 'Vastu consultation', 'Griha Pravesh pooja', 'online pooja India']}
         path={VEDIC_PATH}
-        jsonLd={[breadcrumbLd(crumbs)]}
+        jsonLd={[breadcrumbLd(crumbs), serviceLd('Vedic Pooja, Astrology and Vastu services', 'Vedic Pooja ceremonies, Vedic Astrology consultations and Vastu guidance for homes and offices.', '/culture-and-vedic-services')]}
       />
       <PageHero
         tone="vedic"

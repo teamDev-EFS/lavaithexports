@@ -27,8 +27,9 @@ export default function Contact() {
   return (
     <>
       <Seo
-        title="Contact Us"
-        description="Contact Lavaith Exports LLP in Kesur, Madhya Pradesh, India. Email our export team, request a quote or enquire about Vedic Pooja, Astrology and Vastu."
+        title="Contact Us: Export Enquiries from India"
+        description="Contact Lavaith Exports LLP in Kesur, Madhya Pradesh, India. Email or WhatsApp our export team, request a quote or ask about Vedic Pooja and Vastu."
+        keywords={['contact Indian exporter', 'export enquiry India', 'Lavaith Exports contact', 'spice exporter WhatsApp', 'Kesur Madhya Pradesh']}
         path="/contact"
         jsonLd={[organizationLd(), breadcrumbLd(crumbs)]}
       />

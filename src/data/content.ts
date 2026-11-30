@@ -186,13 +186,13 @@ export type GalleryGroup = 'Onion & garlic' | 'Fields & farming' | 'Spices & ing
 
 export const GALLERY: Array<{ image: ImageName; group: GalleryGroup; caption: string }> = [
   { image: 'gallery-garlic-powder', group: 'Onion & garlic', caption: 'Garlic pieces' },
-  { image: 'onions-at-harvest', group: 'Fields & farming', caption: 'Onions at harvest' },
+  { image: 'gallery-red-onions', group: 'Onion & garlic', caption: 'Fresh red onions' },
   { image: 'category-wheat-ears', group: 'Fields & farming', caption: 'Ripe wheat from above' },
   { image: 'gallery-turmeric', group: 'Spices & ingredients', caption: 'Turmeric root and powder' },
   { image: 'gallery-moringa', group: 'Spices & ingredients', caption: 'Moringa leaf powder' },
   { image: 'gallery-amla', group: 'Spices & ingredients', caption: 'Amla, the Indian gooseberry' },
   { image: 'product-flour-sack', group: 'Spices & ingredients', caption: 'Wheat flour (atta)' },
-  { image: 'painted-wooden-toys', group: 'Crafts & toys', caption: 'Hand-painted wooden figures' },
+  { image: 'gallery-wooden-shape-puzzle', group: 'Crafts & toys', caption: 'Wooden shape puzzle' },
   { image: 'gallery-brass-bell', group: 'Crafts & toys', caption: 'Handcrafted brass bells' },
   { image: 'gallery-handloom-saree', group: 'Crafts & toys', caption: 'Handwoven silk sarees' },
   { image: 'about-havan-ritual', group: 'Vedic services', caption: 'Havan ceremony' },

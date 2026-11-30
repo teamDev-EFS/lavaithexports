@@ -44,8 +44,9 @@ export default function Gallery() {
   return (
     <>
       <Seo
-        title="Gallery: Products, Fields, Crafts & Logistics"
-        description="Photographs of Lavaith Exports product samples including dehydrated onion and garlic, along with fields, spices, handicrafts, handloom textiles and logistics."
+        title="Gallery: Indian Spices, Crops & Crafts"
+        description="Photos of Lavaith Exports products: dehydrated onion and garlic, turmeric, moringa, amla, wheat flour, fields, handicrafts, wooden toys and sarees."
+        keywords={['Indian spices photos', 'onion garlic powder images', 'Indian handicrafts gallery', 'wooden toys India', 'handloom sarees']}
         path="/gallery"
         jsonLd={[breadcrumbLd(crumbs)]}
       />

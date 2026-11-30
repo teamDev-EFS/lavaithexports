@@ -32,8 +32,9 @@ export default function Quality() {
   return (
     <>
       <Seo
-        title="Quality & Compliance"
-        description="How Lavaith Exports approaches product specifications, testing, packaging, export documentation and destination-market compliance, and our position on product claims."
+        title="Quality & Compliance for Indian Exports"
+        description="How Lavaith Exports handles product specifications, testing, packaging, export documents and destination-market compliance, with no unverified claims."
+        keywords={['export quality India', 'food export compliance', 'spice export specifications', 'certificate of analysis', 'export documentation India']}
         path="/quality-and-compliance"
         jsonLd={[breadcrumbLd(crumbs)]}
       />

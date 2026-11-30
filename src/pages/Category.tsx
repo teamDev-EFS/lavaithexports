@@ -5,8 +5,8 @@ import { Reveal } from '../components/ui/Reveal';
 import { ButtonLink } from '../components/ui/Button';
 import { Img } from '../components/ui/Img';
 import { ProductCard } from '../components/product/ProductCard';
-import { CATEGORIES, categoryPath, getCategory, productsIn } from '../data/products';
-import { Seo, breadcrumbLd } from '../lib/seo';
+import { CATEGORIES, categoryPath, getCategory, productPath, productsIn } from '../data/products';
+import { Seo, breadcrumbLd, itemListLd } from '../lib/seo';
 import NotFound from './NotFound';
 
 export default function Category() {
@@ -24,7 +24,13 @@ export default function Category() {
 
   return (
     <>
-      <Seo title={category.seoTitle} description={category.seoDescription} path={categoryPath(category.slug)} jsonLd={[breadcrumbLd(crumbs)]} />
+      <Seo
+        title={category.seoTitle}
+        description={category.seoDescription}
+        keywords={[`${category.name} exporter India`, `buy ${category.name.toLowerCase()} wholesale`, ...items.map((p) => `${p.name} supplier`), 'Lavaith Exports']}
+        path={categoryPath(category.slug)}
+        jsonLd={[breadcrumbLd(crumbs), itemListLd(category.name, items.map((p) => ({ name: p.name, path: productPath(p) })))]}
+      />
       <PageHero image={category.image} crumbs={crumbs} title={category.name} intro={category.intro}>
         <ButtonLink to="/request-a-quote" variant="gold" size="lg">
           Request a Quote

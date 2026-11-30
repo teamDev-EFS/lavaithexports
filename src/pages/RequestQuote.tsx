@@ -24,8 +24,9 @@ export default function RequestQuote() {
   return (
     <>
       <Seo
-        title="Request a Quote"
-        description="Request a quotation from Lavaith Exports. Share the product, quantity, destination, packaging and specifications you need, and we will reply with next steps."
+        title="Request a Quote: Indian Spices & Powders"
+        description="Request a quote from Lavaith Exports. Share the product, quantity, destination and packaging you need and we reply with availability and next steps."
+        keywords={['request quote Indian spices', 'bulk spices India quote', 'onion garlic powder quote', 'wheat flour export quote', 'import from India']}
         path="/request-a-quote"
         jsonLd={[breadcrumbLd(crumbs)]}
       />

@@ -28,8 +28,9 @@ export default function Insights() {
   return (
     <>
       <Seo
-        title="Insights for Importers"
-        description="Practical articles for importers on onion and garlic, turmeric, writing an export enquiry and shipment terms such as FOB and CIF."
+        title="Export Insights for Importers"
+        description="Practical guides for importers: dehydrated onion and garlic specifications, turmeric grades, writing an export enquiry and FOB vs CIF shipment terms."
+        keywords={['import from India guide', 'dehydrated onion specifications', 'turmeric curcumin importers', 'FOB vs CIF India', 'export enquiry template']}
         path="/insights"
         jsonLd={[breadcrumbLd(crumbs)]}
       />

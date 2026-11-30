@@ -38,8 +38,9 @@ export default function Home() {
   return (
     <>
       <Seo
-        title={`${SITE.legalName} | From Indian Roots to Global Routes`}
-        description="Lavaith Exports LLP connects global buyers with Indian wheat, flour, turmeric, spices, dehydrated onion and garlic powder, moringa, amla, handicrafts and handloom sarees."
+        title={`${SITE.name} | Indian Spices, Onion & Garlic Exporter`}
+        description="Lavaith Exports connects importers with Indian spices, turmeric, dehydrated onion and garlic powder, wheat flour, moringa, amla, handicrafts and sarees."
+        keywords={['Indian spices exporter', 'dehydrated onion powder exporter', 'garlic powder supplier India', 'turmeric exporter', 'wheat flour atta exporter', 'Indian exporter Madhya Pradesh', 'buy Indian spices wholesale', 'Lavaith Exports']}
         path="/"
         jsonLd={[organizationLd(), websiteLd()]}
       />

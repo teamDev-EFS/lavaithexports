@@ -44,8 +44,9 @@ export default function FarmsSourcing() {
   return (
     <>
       <Seo
-        title="Our Farms & Sourcing"
-        description="How Lavaith Exports grows, sources, processes and packs its products, from our family farms in Kesur, Madhya Pradesh to partner farmers, artisans and weavers."
+        title="Farm-Sourced Indian Produce from Kesur, MP"
+        description="How Lavaith Exports grows, sources, processes and packs wheat, onion, garlic and spices from family farms in Kesur, Madhya Pradesh and partner farmers."
+        keywords={['farm sourced Indian produce', 'Madhya Pradesh wheat onion garlic', 'traceable sourcing India', 'direct from farm exporter', 'Kesur farms']}
         path="/farms-and-sourcing"
         jsonLd={[breadcrumbLd(crumbs)]}
       />

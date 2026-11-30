@@ -4,7 +4,7 @@ import { Reveal } from '../components/ui/Reveal';
 import { Img } from '../components/ui/Img';
 import { ButtonLink } from '../components/ui/Button';
 import { EXPORT_FAQS, EXPORT_SERVICES, PROCESS_STEPS, QUOTATION_CONFIRMS } from '../data/content';
-import { Seo, breadcrumbLd, faqLd } from '../lib/seo';
+import { Seo, breadcrumbLd, faqLd, serviceLd } from '../lib/seo';
 
 const crumbs = [
   { name: 'Home', path: '/' },
@@ -17,10 +17,11 @@ export default function ExportServices() {
   return (
     <>
       <Seo
-        title="Export Services: Enquiries, Samples, Packaging & Shipping"
-        description="Order enquiries, samples, packaging, private labelling, export documentation and shipment coordination on FOB or CIF terms. How Lavaith Exports works with importers."
+        title="Export Services: Samples, Packing, Shipping"
+        description="Order enquiries, samples, packaging, private labelling, export documents and shipment coordination on FOB or CIF terms. How we work with importers."
+        keywords={['export services India', 'FOB CIF export from India', 'private label spices', 'export documentation', 'sample shipment', 'India export packaging']}
         path="/export-services"
-        jsonLd={[breadcrumbLd(crumbs), faqLd(EXPORT_FAQS)]}
+        jsonLd={[breadcrumbLd(crumbs), faqLd(EXPORT_FAQS), serviceLd('Export services from India', 'Order enquiries, samples, packaging, export documentation and shipment coordination for importers.', '/export-services')]}
       />
       <PageHero
         image="container-port-aerial"

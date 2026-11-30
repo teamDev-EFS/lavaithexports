@@ -37,7 +37,7 @@ export default function InsightPost() {
 
   return (
     <>
-      <Seo title={post.title} description={post.excerpt} path={path} type="article" image={image(post.image).src} jsonLd={[articleLd, breadcrumbLd(crumbs)]} />
+      <Seo title={post.title} keywords={[post.topic, 'import from India', 'Indian exporter guide', 'Lavaith Exports']} description={post.excerpt} path={path} type="article" image={image(post.image).src} jsonLd={[articleLd, breadcrumbLd(crumbs)]} />
       <PageHero image={post.image} crumbs={crumbs.slice(0, 2).concat({ name: post.topic, path })} title={post.title} />
 
       <article className="py-20 md:py-28">

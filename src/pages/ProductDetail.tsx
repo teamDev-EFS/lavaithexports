@@ -11,7 +11,7 @@ import { QuoteForm } from '../components/forms/QuoteForm';
 import { PRODUCTS, categoryPath, getCategory, getProduct, productPath, productsIn } from '../data/products';
 import { whatsappHref } from '../config/site';
 import { image } from '../lib/images';
-import { Seo, breadcrumbLd } from '../lib/seo';
+import { Seo, breadcrumbLd, productLd } from '../lib/seo';
 import { cn } from '../lib/cn';
 import NotFound from './NotFound';
 
@@ -45,7 +45,11 @@ export default function ProductDetail() {
         path={productPath(product)}
         image={image(product.images[0]).src}
         type="product"
-        jsonLd={[breadcrumbLd(crumbs)]}
+        keywords={[`${product.name} exporter India`, `${product.name} supplier`, `buy ${product.name.toLowerCase()} wholesale`, `${product.name} manufacturer India`, 'Lavaith Exports']}
+        jsonLd={[
+          breadcrumbLd(crumbs),
+          productLd({ name: product.name, description: product.seoDescription, path: productPath(product), image: image(product.images[0]).src, category: category?.name ?? 'Indian exports' }),
+        ]}
       />
 
       <section className="relative overflow-hidden bg-navy-950 pt-36 pb-40 text-white md:pt-40 md:pb-48">

@@ -9,6 +9,7 @@ export type HeadData = {
   path: string;
   image?: string;
   type?: 'website' | 'article' | 'product';
+  keywords?: string[];
   noindex?: boolean;
   jsonLd?: JsonLd[];
 };
@@ -26,11 +27,13 @@ export const HeadCollectorProvider = HeadContext.Provider;
 const GOOGLE_VERIFY = (import.meta.env.VITE_GOOGLE_SITE_VERIFICATION ?? '').trim();
 
 function resolve(d: HeadData) {
-  const title = d.title.includes(SITE.name) ? d.title : `${d.title} | ${SITE.legalName}`;
+  // Search results cut titles near 60 characters, so the brand is added only while it fits.
+  const withBrand = `${d.title} | ${SITE.name}`;
+  const title = d.title.includes(SITE.name) || withBrand.length > 60 ? d.title : withBrand;
   const url = absoluteUrl(d.path);
   const image = d.image ? (/^https?:/.test(d.image) ? d.image : absoluteUrl(d.image)) : absoluteUrl(SITE.ogImage);
   const robots = d.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
-  return { title, url, image, robots, description: d.description, type: d.type ?? 'website', jsonLd: d.jsonLd ?? [] };
+  return { title, url, image, robots, keywords: (d.keywords ?? []).join(', '), description: d.description, type: d.type ?? 'website', jsonLd: d.jsonLd ?? [] };
 }
 
 type Resolved = ReturnType<typeof resolve>;
@@ -38,6 +41,8 @@ type Resolved = ReturnType<typeof resolve>;
 const META_TAGS: Array<{ attr: 'name' | 'property'; key: string; value: (r: Resolved) => string }> = [
   { attr: 'name', key: 'description', value: (r) => r.description },
   { attr: 'name', key: 'robots', value: (r) => r.robots },
+  { attr: 'name', key: 'keywords', value: (r) => r.keywords },
+  { attr: 'name', key: 'author', value: () => SITE.legalName },
   { attr: 'property', key: 'og:type', value: (r) => r.type },
   { attr: 'property', key: 'og:site_name', value: () => SITE.name },
   { attr: 'property', key: 'og:title', value: (r) => r.title },
@@ -62,7 +67,9 @@ export function renderHead(data: HeadData): string {
   const lines = [
     `<title>${escapeAttr(r.title)}</title>`,
     `<link rel="canonical" href="${escapeAttr(r.url)}" />`,
-    ...META_TAGS.map((m) => `<meta ${m.attr}="${m.key}" content="${escapeAttr(m.value(r))}" />`),
+    `<link rel="alternate" hreflang="en" href="${escapeAttr(r.url)}" />`,
+    `<link rel="alternate" hreflang="x-default" href="${escapeAttr(r.url)}" />`,
+    ...META_TAGS.filter((m) => m.value(r)).map((m) => `<meta ${m.attr}="${m.key}" content="${escapeAttr(m.value(r))}" />`),
   ];
   if (r.image.endsWith('/og-image.jpg')) {
     lines.push('<meta property="og:image:width" content="1200" />', '<meta property="og:image:height" content="630" />');
@@ -183,4 +190,34 @@ export const faqLd = (faqs: Array<{ q: string; a: string }>): JsonLd => ({
     name: f.q,
     acceptedAnswer: { '@type': 'Answer', text: f.a },
   })),
+});
+
+export const productLd = (p: { name: string; description: string; path: string; image: string; category: string }): JsonLd => ({
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: p.name,
+  description: p.description,
+  url: absoluteUrl(p.path),
+  image: /^https?:/.test(p.image) ? p.image : absoluteUrl(p.image),
+  category: p.category,
+  brand: { '@type': 'Brand', name: SITE.name },
+  manufacturer: { '@id': `${SITE.url}/#organization` },
+  countryOfOrigin: { '@type': 'Country', name: 'India' },
+});
+
+export const itemListLd = (name: string, items: Array<{ name: string; path: string }>): JsonLd => ({
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name,
+  itemListElement: items.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.name, url: absoluteUrl(item.path) })),
+});
+
+export const serviceLd = (name: string, description: string, path: string): JsonLd => ({
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name,
+  description,
+  url: absoluteUrl(path),
+  areaServed: 'Worldwide',
+  provider: { '@id': `${SITE.url}/#organization` },
 });
