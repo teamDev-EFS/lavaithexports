@@ -50,7 +50,7 @@ export default function Gallery() {
         jsonLd={[breadcrumbLd(crumbs)]}
       />
       <PageHero
-        image="hero-handloom-silk-sarees"
+        image="gallery-silk-sarees"
         crumbs={crumbs}
         title="Gallery"
         intro="Product samples, fields, ingredients, crafts and the journey to market."

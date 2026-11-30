@@ -31,7 +31,7 @@ export default function About() {
         jsonLd={[organizationLd(), breadcrumbLd(crumbs)]}
       />
       <PageHero
-        image="hero-golden-wheat-field"
+        image="about-wheat-with-dew"
         crumbs={crumbs}
         title={
           <>
@@ -151,7 +151,7 @@ export default function About() {
                 <h2 className="text-[2.5rem] leading-[1.08] md:text-[3.5rem]">The values we work by</h2>
               </Reveal>
               <Reveal delay={0.1} className="mt-10 hidden overflow-hidden rounded-[1.75rem] lg:block">
-                <Img name="village-farmland" sizes="30vw" className="aspect-[4/5] w-full object-cover" />
+                <Img name="about-green-wheat-field" sizes="30vw" className="aspect-[4/5] w-full object-cover" />
               </Reveal>
             </div>
           </div>
@@ -170,7 +170,7 @@ export default function About() {
         <div className="container-x grid items-center gap-14 lg:grid-cols-12">
           <Reveal className="lg:col-span-6">
             <div className="overflow-hidden rounded-[1.75rem]">
-              <Img name="ganesh-puja-setup" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/3] w-full object-cover" />
+              <Img name="about-havan-ritual" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/3] w-full object-cover" />
             </div>
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5 lg:col-start-8">

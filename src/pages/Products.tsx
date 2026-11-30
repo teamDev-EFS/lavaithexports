@@ -21,7 +21,7 @@ export default function Products() {
         jsonLd={[breadcrumbLd(crumbs)]}
       />
       <PageHero
-        image="hero-indian-spice-mounds"
+        image="hero-spice-spoon-and-jars"
         crumbs={crumbs}
         title="Our products"
         intro="Five categories, from agricultural commodities to handwoven textiles. Specifications, formats and packaging are agreed with every buyer."

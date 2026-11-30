@@ -7,8 +7,8 @@ import type { ImageName } from '../../lib/images';
 import { cn } from '../../lib/cn';
 
 const SLIDES: Array<{ image: ImageName; label: string }> = [
-  { image: 'hero-garlic-bulbs', label: 'Onion & garlic' },
-  { image: 'hero-indian-spice-mounds', label: 'Spices & seasonings' },
+  { image: 'hero-garlic-powder-bowl', label: 'Onion & garlic' },
+  { image: 'hero-spice-spoon-and-jars', label: 'Spices & seasonings' },
   { image: 'hero-handloom-silk-sarees', label: 'Handloom sarees' },
   { image: 'hero-container-ship-at-sea', label: 'Global routes' },
 ];

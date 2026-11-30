@@ -327,7 +327,7 @@ function CompanyPanel() {
         ))}
       </ul>
       <div className="col-span-4 flex items-center gap-5 rounded-[1.125rem] bg-navy-900 p-5 text-white">
-        <Img name="village-farmland" sizes="120px" className="h-28 w-24 shrink-0 rounded-[0.875rem] object-cover" />
+        <Img name="menu-green-wheat" sizes="120px" className="h-28 w-24 shrink-0 rounded-[0.875rem] object-cover" />
         <p className="font-display text-xl leading-snug">
           Our journey begins in Kesur, Madhya Pradesh, with a family connection to farming.
         </p>

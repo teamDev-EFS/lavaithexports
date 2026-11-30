@@ -80,7 +80,7 @@ export const INSIGHTS: Insight[] = [
     topic: 'Ingredients',
     date: '2026-10-08',
     readMinutes: 4,
-    image: 'red-onions-indian-market',
+    image: 'article-onion-garlic-powders',
     body: [
       {
         type: 'p',
@@ -171,7 +171,7 @@ export const INSIGHTS: Insight[] = [
     topic: 'Ingredients',
     date: '2026-09-10',
     readMinutes: 4,
-    image: 'turmeric-fingers-and-powder',
+    image: 'article-turmeric-bowl',
     body: [
       {
         type: 'p',

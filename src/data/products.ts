@@ -43,7 +43,7 @@ export const CATEGORIES: Category[] = [
     short: 'Wheat and wheat flour',
     intro:
       'Indian wheat and wheat flour for milling, food processing and other commercial uses, offered subject to availability and the requirements of your destination market.',
-    image: 'wheat-ears-at-sunset',
+    image: 'category-wheat-ears',
     seoTitle: 'Indian Wheat & Wheat Flour (Atta) Supplier',
     seoDescription:
       'Enquire about Indian wheat and wheat flour (atta) from Lavaith Exports. Variety, grade, packing and quantities agreed with each buyer, subject to export policy.',
@@ -54,7 +54,7 @@ export const CATEGORIES: Category[] = [
     short: 'Turmeric and Indian spices',
     intro:
       'Turmeric and a selection of whole and ground Indian spices, with grade, form and quality parameters agreed for each destination market.',
-    image: 'hero-indian-spice-mounds',
+    image: 'category-spice-assortment',
     seoTitle: 'Indian Spices & Turmeric Exporter',
     seoDescription:
       'Source turmeric, cumin, coriander, chilli, black pepper, cardamom and other Indian spices. Whole or ground, with specifications agreed per order.',
@@ -65,7 +65,7 @@ export const CATEGORIES: Category[] = [
     short: 'Onion, garlic, moringa and amla powders',
     intro:
       'Dehydrated onion and garlic powders, moringa leaf powder and amla powder in convenient ingredient formats for food processing and selected applications.',
-    image: 'red-onions-indian-market',
+    image: 'category-onion-powder',
     seoTitle: 'Dehydrated Onion, Garlic, Moringa & Amla Powder Supplier',
     seoDescription:
       'Dehydrated onion powder, dehydrated garlic powder, moringa powder and amla powder from India. Grade, mesh size, packaging and documents discussed at enquiry.',
@@ -76,7 +76,7 @@ export const CATEGORIES: Category[] = [
     short: 'Decorative crafts and wooden toys',
     intro:
       'Decorative pieces, brassware, wooden articles, traditional wooden toys and other craft products that reflect the skills and design traditions of communities across India.',
-    image: 'potter-shaping-clay',
+    image: 'category-wood-carving',
     seoTitle: 'Indian Handicrafts & Wooden Toys for Importers',
     seoDescription:
       'Enquire about Indian handicrafts and traditional wooden toys, including brassware, wooden articles and decorative pieces. Photographs, dimensions and order quantities on request.',
@@ -87,7 +87,7 @@ export const CATEGORIES: Category[] = [
     short: 'Handwoven cotton, silk and blends',
     intro:
       'Handwoven sarees that celebrate the artistry of skilled weavers, in cotton, silk and blended fabrics across traditional and contemporary designs.',
-    image: 'hero-handloom-silk-sarees',
+    image: 'category-handloom-weaving',
     seoTitle: 'Indian Handloom Sarees for Wholesale Buyers',
     seoDescription:
       'Indian handloom sarees in cotton, silk and blended fabrics. Fabric composition, weaving details, colours and order quantities shared for selected designs.',
@@ -107,7 +107,7 @@ export const PRODUCTS: Product[] = [
     formats: ['White onion powder', 'Pink onion powder', 'Flakes, subject to availability'],
     applications: ['Seasoning blends', 'Snack foods', 'Sauces and soups', 'Food processing'],
     confirmAtEnquiry: ['Product grade', 'Mesh size', 'Moisture parameters', 'Packaging', 'Available documentation'],
-    images: ['red-onions-indian-market', 'onions-at-harvest'],
+    images: ['product-onion-powder'],
     seoTitle: 'Dehydrated Onion Powder Exporter from India',
     seoDescription:
       'Dehydrated white and pink onion powder and flakes for seasoning blends, snacks, sauces and soups. Grade, mesh size, moisture and packaging agreed per order.',
@@ -124,7 +124,7 @@ export const PRODUCTS: Product[] = [
     formats: ['Garlic powder', 'Garlic flakes, subject to availability'],
     applications: ['Spice blends', 'Seasonings', 'Sauces', 'Snacks', 'Prepared foods'],
     confirmAtEnquiry: ['Available formats', 'Technical specifications', 'Packaging', 'Documentation'],
-    images: ['dried-garlic-pieces', 'garlic-basket-market', 'garlic-bulbs-rustic'],
+    images: ['product-garlic-flakes-sack', 'product-garlic-slices'],
     seoTitle: 'Dehydrated Garlic Powder Exporter from India',
     seoDescription:
       'Dehydrated garlic powder and flakes for spice blends, seasonings, sauces, snacks and prepared foods. Formats and technical specifications confirmed per order.',
@@ -142,7 +142,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Milling', 'Food processing', 'Other commercial applications'],
     confirmAtEnquiry: ['Variety', 'Crop year', 'Grade', 'Quality parameters', 'Packing', 'Shipment quantity'],
     note: 'Shipments are subject to India’s prevailing export policy for wheat, which we confirm with you at the time of enquiry.',
-    images: ['wheat-ears-at-sunset', 'wheat-field-aerial', 'hero-golden-wheat-field'],
+    images: ['product-wheat-flour-scoops'],
     seoTitle: 'Indian Wheat Supplier for Milling & Food Processing',
     seoDescription:
       'Enquire about Indian wheat for milling and food processing. Variety, crop year, grade, packing and shipment quantity agreed per order, subject to export policy.',
@@ -161,7 +161,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Chapati and roti', 'Food service', 'Retail packs', 'Food processing'],
     confirmAtEnquiry: ['Flour type', 'Milling requirements', 'Intended use', 'Packaging format', 'Shelf-life details'],
     note: 'Shipments are subject to India’s prevailing export policy for wheat products, which we confirm with you at the time of enquiry.',
-    images: ['wheat-flour-in-bowl', 'chapati-on-tava'],
+    images: ['product-flour-sack'],
     seoTitle: 'Wheat Flour (Atta) Supplier from India',
     seoDescription:
       'Indian wheat flour (atta) for food service, retail and processing. Flour type, milling, packaging and shelf life agreed before order confirmation.',
@@ -179,7 +179,7 @@ export const PRODUCTS: Product[] = [
     formats: ['Whole turmeric fingers', 'Turmeric powder'],
     applications: ['Spice blends and curry powders', 'Food manufacturing', 'Retail and food service'],
     confirmAtEnquiry: ['Grade', 'Curcumin specification', 'Testing', 'Packaging', 'Lot parameters'],
-    images: ['turmeric-powder-and-roots', 'turmeric-fingers-and-powder'],
+    images: ['product-turmeric-mortar'],
     seoTitle: 'Turmeric Fingers & Turmeric Powder Exporter',
     seoDescription:
       'Whole turmeric fingers and turmeric powder from India. Grade, curcumin specification, testing and packaging confirmed for each product lot.',
@@ -196,7 +196,7 @@ export const PRODUCTS: Product[] = [
     formats: ['Whole spices', 'Ground spices'],
     applications: ['Cumin', 'Coriander', 'Chilli', 'Black pepper', 'Cardamom', 'Other varieties on request'],
     confirmAtEnquiry: ['Spice and variety', 'Grade', 'Form', 'Quality parameters', 'Destination market'],
-    images: ['indian-spice-market', 'whole-spices-flat-lay', 'hero-indian-spice-mounds'],
+    images: ['product-spice-market', 'product-spices-on-board'],
     seoTitle: 'Indian Spices Exporter: Cumin, Coriander, Chilli & More',
     seoDescription:
       'Whole and ground Indian spices including cumin, coriander, chilli, black pepper and cardamom. Tailored quotations by spice, grade, form and destination.',
@@ -215,7 +215,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Food applications', 'Beverages', 'Plant-based products'],
     confirmAtEnquiry: ['Grade', 'Processing details', 'Product specifications', 'Packaging', 'Quality documentation'],
     note: 'Product suitability and any permitted claims depend on the regulations of your destination market.',
-    images: ['moringa-leaf-powder', 'moringa-tree-leaves'],
+    images: ['product-moringa-powder'],
     seoTitle: 'Moringa Leaf Powder Supplier from India',
     seoDescription:
       'Moringa leaf powder for selected food, beverage and plant-based applications. Grade, processing details, specifications and documentation on enquiry.',
@@ -234,7 +234,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Food applications', 'Herbal preparations', 'Personal-care preparations'],
     confirmAtEnquiry: ['Intended use', 'Specifications', 'Packaging', 'Documentation'],
     note: 'Suitability depends on your intended use and the regulations that apply in your market.',
-    images: ['amla-in-wicker-basket', 'amla-freshly-picked-bowl', 'amla-indian-gooseberry'],
+    images: ['product-amla-powder'],
     seoTitle: 'Amla (Indian Gooseberry) Powder Supplier',
     seoDescription:
       'Amla powder from the Indian gooseberry for selected food, herbal and personal-care applications. Specifications, packaging and documentation on enquiry.',
@@ -251,7 +251,7 @@ export const PRODUCTS: Product[] = [
     formats: ['Decorative pieces', 'Brassware', 'Wooden articles', 'Textiles', 'Other craft products'],
     applications: ['Home décor retail', 'Gift and lifestyle stores', 'Hospitality interiors'],
     confirmAtEnquiry: ['Product photographs', 'Dimensions', 'Materials', 'Order quantities', 'Packing requirements'],
-    images: ['potter-shaping-clay', 'brass-bells-handicraft', 'handmade-clay-pots', 'pottery-hands-monochrome'],
+    images: ['product-handicraft-market', 'product-carved-wooden-box'],
     seoTitle: 'Indian Handicrafts Supplier: Brassware, Wood & Décor',
     seoDescription:
       'Indian handicrafts for importers and retailers, including brassware, wooden articles, decorative pieces and textiles. Photographs and dimensions on request.',
@@ -269,7 +269,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Toy and gift retail', 'Museum and souvenir shops', 'Home décor'],
     confirmAtEnquiry: ['Designs and photographs', 'Dimensions', 'Wood, paints and finishes', 'Toy-safety requirements', 'Order quantities', 'Packing'],
     note: 'Toy-safety standards differ by destination market. We confirm the applicable requirements and documents with you before an order is placed.',
-    images: ['wooden-spinning-tops', 'wooden-toy-vehicles', 'wooden-elephant-toy'],
+    images: ['product-wooden-blocks', 'product-wooden-toy-car'],
     seoTitle: 'Indian Wooden Toys: Hand-Painted Traditional Toys',
     seoDescription:
       'Traditional hand-painted Indian wooden toys, figurines and dolls for retailers and importers. Designs, finishes and toy-safety requirements confirmed per order.',
@@ -286,7 +286,7 @@ export const PRODUCTS: Product[] = [
     formats: ['Cotton', 'Silk', 'Blended fabrics'],
     applications: ['Traditional designs', 'Contemporary designs', 'Boutique and wholesale ranges'],
     confirmAtEnquiry: ['Fabric composition', 'Weaving details', 'Dimensions', 'Colours', 'Care instructions', 'Order quantities'],
-    images: ['hero-handloom-silk-sarees'],
+    images: ['product-saree-fabric'],
     seoTitle: 'Indian Handloom Sarees: Cotton, Silk & Blends',
     seoDescription:
       'Handwoven Indian sarees in cotton, silk and blended fabrics, traditional and contemporary. Fabric, weaving details and order quantities shared on request.',

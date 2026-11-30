@@ -38,7 +38,7 @@ export default function Quality() {
         jsonLd={[breadcrumbLd(crumbs)]}
       />
       <PageHero
-        image="spices-on-spoons-marble"
+        image="quality-spice-processing"
         crumbs={crumbs}
         title="Quality & compliance"
         intro="Quality begins with a clear specification. We agree the details with you first, then work to deliver exactly what was agreed."

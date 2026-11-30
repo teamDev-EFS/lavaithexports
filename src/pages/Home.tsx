@@ -94,10 +94,7 @@ function Heritage() {
       <div className="container-x grid items-center gap-16 lg:grid-cols-12 lg:gap-12">
         <Reveal className="relative lg:col-span-6">
           <div className="overflow-hidden rounded-[1.75rem]">
-            <Img name="green-farmland-india" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/5] w-full object-cover md:aspect-[5/5]" />
-          </div>
-          <div className="absolute -right-4 -bottom-12 hidden w-52 overflow-hidden rounded-[1.375rem] ring-8 ring-paper md:block lg:-right-10 lg:w-60">
-            <Img name="onions-at-harvest" sizes="240px" className="aspect-[3/4] w-full object-cover" />
+            <Img name="farmland-green-crop-rows" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/5] w-full object-cover md:aspect-[5/5]" />
           </div>
         </Reveal>
         <div className="lg:col-span-5 lg:col-start-8">
@@ -196,7 +193,7 @@ function WhyLavaith() {
               </p>
             </Reveal>
             <Reveal delay={0.1} className="mt-10 hidden overflow-hidden rounded-[1.75rem] lg:block">
-              <Img name="grain-and-spice-sacks" sizes="40vw" className="aspect-[16/11] w-full object-cover" />
+              <Img name="garlic-flakes-on-board" sizes="40vw" className="aspect-[16/11] w-full object-cover" />
             </Reveal>
           </div>
         </div>
@@ -294,7 +291,7 @@ function VedicBand() {
   return (
     <section className="relative isolate overflow-hidden bg-vedic-950 text-white">
       <div className="absolute inset-0 -z-10">
-        <Img name="brass-oil-lamps" sizes="100vw" className="h-full w-full object-cover" />
+        <Img name="vedic-brass-lamp" sizes="100vw" className="h-full w-full object-cover" />
       </div>
       <div className="absolute inset-0 -z-10 bg-[linear-gradient(100deg,rgba(42,13,16,0.96)_0%,rgba(63,21,25,0.85)_45%,rgba(63,21,25,0.4)_100%)]" />
       <div className="container-x grid gap-12 py-24 md:py-32 lg:grid-cols-12">

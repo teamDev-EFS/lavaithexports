@@ -31,7 +31,7 @@ export default function VedicServices() {
       />
       <PageHero
         tone="vedic"
-        image="havan-ceremony"
+        image="vedic-puja-thali"
         crumbs={crumbs}
         title={
           <>
