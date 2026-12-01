@@ -20,7 +20,7 @@ All images are sized to Meta's current recommendations and use the brand colours
 - **Action button:** Send WhatsApp Message, number +91 93000 00383
 - **Contact:** WhatsApp +91 93000 00383, Instagram @lavaith_exports, Kesur, Madhya Pradesh, India
 - **About (longer description):**
-  Lavaith Exports LLP connects global buyers with Indian agricultural commodities, spices, plant-based powders, handicrafts, wooden toys and handloom sarees. Our roots are in Kesur, Madhya Pradesh, where our family has a close connection with farming. Share the product, quantity and destination you need and we will reply with availability and next steps. We also offer Vedic Pooja, Astrology and Vastu services separately from our export business.
+  Lavaith Exports LLP connects global buyers with Indian agricultural commodities, spices, dehydrated products, handicrafts, wooden toys and handloom sarees. Our roots are in Kesur, Madhya Pradesh, where our family has a close connection with farming. Share the product, quantity and destination you need and we will reply with availability and next steps. We also offer Vedic Pooja, Astrology and Vastu services separately from our export business.
 
 After the page is live, add its link to the website by setting `VITE_SOCIAL_FACEBOOK` (see `.env.example`) and redeploying. The Facebook icon then appears in the footer automatically.
 
@@ -38,11 +38,11 @@ After the page is live, add its link to the website by setting `VITE_SOCIAL_FACE
 ## Captions for the first posts
 
 **Post 1 (brand)**
-From Indian Roots to Global Routes. Lavaith Exports LLP brings agricultural commodities, spices, plant-based powders, handicrafts and handloom sarees from India to buyers around the world. Send us your product, quantity and destination on WhatsApp +91 93000 00383.
+From Indian Roots to Global Routes. Lavaith Exports LLP brings agricultural commodities, spices, dehydrated products, handicrafts and handloom sarees from India to buyers around the world. Send us your product, quantity and destination on WhatsApp +91 93000 00383.
 #LavaithExports #IndianExports #ExportFromIndia #MadeInIndia #Importers
 
 **Post 2 (what we export)**
-Five categories, one dependable partner: plant-based powders, spices and seasonings, agricultural commodities, Indian handicrafts and handloom sarees. Specifications, packing and documents are agreed with you before every order.
+Five categories, one dependable partner: dehydrated products, spices and seasonings, agricultural commodities, Indian handicrafts and handloom sarees. Specifications, packing and documents are agreed with you before every order.
 #IndianSpices #AgroExports #B2B #GlobalTrade #LavaithExports
 
 **Post 3 (onion and garlic)**

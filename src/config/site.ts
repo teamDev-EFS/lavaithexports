@@ -16,7 +16,7 @@ export const SITE = {
   legalName: 'Lavaith Exports LLP',
   tagline: 'From Indian Roots to Global Routes',
   description:
-    'Lavaith Exports LLP connects global buyers with Indian agricultural commodities, spices, plant-based powders, handicrafts and handloom sarees, rooted in a family farming tradition in Kesur, Madhya Pradesh.',
+    'Lavaith Exports LLP connects global buyers with Indian agricultural commodities, spices, dehydrated products, handicrafts and handloom sarees, rooted in a family farming tradition in Kesur, Madhya Pradesh.',
   url: (clean(env.VITE_SITE_URL) || 'https://www.lavaithexports.com').replace(/\/+$/, ''),
   email: clean(env.VITE_CONTACT_EMAIL) || 'info@lavaithexports.com',
   servicesEmail: clean(env.VITE_SERVICES_EMAIL) || clean(env.VITE_CONTACT_EMAIL) || 'info@lavaithexports.com',

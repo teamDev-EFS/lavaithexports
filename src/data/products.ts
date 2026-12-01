@@ -3,7 +3,7 @@ import type { ImageName } from './image-meta';
 export type CategorySlug =
   | 'agricultural-commodities-and-flours'
   | 'spices-and-seasonings'
-  | 'plant-based-powders'
+  | 'dehydrated-products'
   | 'indian-handicrafts'
   | 'handloom-sarees';
 
@@ -34,6 +34,8 @@ export type Product = {
   samplePhotos?: boolean;
   seoTitle: string;
   seoDescription: string;
+  /** Search terms shown on the product page and used as meta keywords. */
+  keywords: string[];
 };
 
 export const CATEGORIES: Category[] = [
@@ -60,15 +62,15 @@ export const CATEGORIES: Category[] = [
       'Source turmeric, cumin, coriander, chilli, black pepper, cardamom and other Indian spices. Whole or ground, with specifications agreed per order.',
   },
   {
-    slug: 'plant-based-powders',
-    name: 'Plant-Based Powders',
-    short: 'Onion, garlic, moringa and amla powders',
+    slug: 'dehydrated-products',
+    name: 'Dehydration Products',
+    short: 'Dehydrated onion, garlic, moringa and amla',
     intro:
-      'Dehydrated onion and garlic powders, moringa leaf powder and amla powder in convenient ingredient formats for food processing and selected applications.',
+      'The best Indian dehydrated products: dehydrated onion and garlic powders, moringa leaf powder and amla powder in convenient ingredient formats for food processing and selected applications.',
     image: 'category-onion-powder',
-    seoTitle: 'Onion, Garlic, Moringa & Amla Powder',
+    seoTitle: 'Best Indian Dehydrated Products Exporter',
     seoDescription:
-      'Dehydrated onion powder, dehydrated garlic powder, moringa powder and amla powder from India. Grade, mesh size, packaging and documents discussed at enquiry.',
+      'Best Indian dehydrated products: dehydrated onion powder, garlic powder, moringa powder and amla powder. Grade, mesh size and packaging agreed per order.',
   },
   {
     slug: 'indian-handicrafts',
@@ -97,7 +99,7 @@ export const CATEGORIES: Category[] = [
 export const PRODUCTS: Product[] = [
   {
     slug: 'dehydrated-onion-powder',
-    category: 'plant-based-powders',
+    category: 'dehydrated-products',
     name: 'Dehydrated Onion Powder',
     summary: 'The familiar savoury character of onion in a convenient, easy-to-handle powder.',
     description: [
@@ -108,13 +110,14 @@ export const PRODUCTS: Product[] = [
     applications: ['Seasoning blends', 'Snack foods', 'Sauces and soups', 'Food processing'],
     confirmAtEnquiry: ['Product grade', 'Mesh size', 'Moisture parameters', 'Packaging', 'Available documentation'],
     images: ['product-onion-powder'],
+    keywords: ['best Indian dehydrated products', 'dehydrated onion powder', 'onion powder exporter India', 'white onion powder', 'pink onion powder', 'dehydrated onion flakes', 'bulk onion powder supplier'],
     seoTitle: 'Dehydrated Onion Powder Exporter India',
     seoDescription:
       'Dehydrated white and pink onion powder and flakes for seasoning blends, snacks, sauces and soups. Grade, mesh size, moisture and packaging agreed per order.',
   },
   {
     slug: 'dehydrated-garlic-powder',
-    category: 'plant-based-powders',
+    category: 'dehydrated-products',
     name: 'Dehydrated Garlic Powder',
     summary: 'The distinctive aroma and flavour of garlic in a convenient ingredient format.',
     description: [
@@ -125,6 +128,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Spice blends', 'Seasonings', 'Sauces', 'Snacks', 'Prepared foods'],
     confirmAtEnquiry: ['Available formats', 'Technical specifications', 'Packaging', 'Documentation'],
     images: ['product-garlic-powder-scoop', 'product-garlic-slices'],
+    keywords: ['best Indian dehydrated products', 'dehydrated garlic powder', 'garlic powder exporter India', 'dehydrated garlic flakes', 'Indian garlic powder', 'bulk garlic powder supplier'],
     seoTitle: 'Dehydrated Garlic Powder Exporter India',
     seoDescription:
       'Dehydrated garlic powder and flakes for spice blends, seasonings, sauces, snacks and prepared foods. Formats and technical specifications confirmed per order.',
@@ -143,6 +147,7 @@ export const PRODUCTS: Product[] = [
     confirmAtEnquiry: ['Variety', 'Crop year', 'Grade', 'Quality parameters', 'Packing', 'Shipment quantity'],
     note: 'Shipments are subject to India’s prevailing export policy for wheat, which we confirm with you at the time of enquiry.',
     images: ['product-wheat-flour-scoops'],
+    keywords: ['Indian wheat exporter', 'wheat for milling', 'bulk wheat supplier India', 'Madhya Pradesh wheat'],
     seoTitle: 'Indian Wheat Supplier for Milling',
     seoDescription:
       'Enquire about Indian wheat for milling and food processing. Variety, crop year, grade, packing and shipment quantity agreed per order, subject to export policy.',
@@ -162,6 +167,7 @@ export const PRODUCTS: Product[] = [
     confirmAtEnquiry: ['Flour type', 'Milling requirements', 'Intended use', 'Packaging format', 'Shelf-life details'],
     note: 'Shipments are subject to India’s prevailing export policy for wheat products, which we confirm with you at the time of enquiry.',
     images: ['product-flour-sack'],
+    keywords: ['wheat flour atta exporter', 'whole wheat atta bulk', 'chapati flour supplier India', 'Indian atta exporter'],
     seoTitle: 'Wheat Flour (Atta) Supplier India',
     seoDescription:
       'Indian wheat flour (atta) for food service, retail and processing. Flour type, milling, packaging and shelf life agreed before order confirmation.',
@@ -180,6 +186,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Spice blends and curry powders', 'Food manufacturing', 'Retail and food service'],
     confirmAtEnquiry: ['Grade', 'Curcumin specification', 'Testing', 'Packaging', 'Lot parameters'],
     images: ['product-turmeric-mortar'],
+    keywords: ['turmeric exporter India', 'turmeric fingers', 'bulk turmeric powder', 'haldi exporter', 'Indian turmeric supplier'],
     seoTitle: 'Turmeric Fingers & Powder Exporter',
     seoDescription:
       'Whole turmeric fingers and turmeric powder from India. Grade, curcumin specification, testing and packaging confirmed for each product lot.',
@@ -197,13 +204,14 @@ export const PRODUCTS: Product[] = [
     applications: ['Cumin', 'Coriander', 'Chilli', 'Black pepper', 'Cardamom', 'Other varieties on request'],
     confirmAtEnquiry: ['Spice and variety', 'Grade', 'Form', 'Quality parameters', 'Destination market'],
     images: ['product-spice-market', 'product-spices-on-board'],
+    keywords: ['Indian spices exporter', 'cumin coriander chilli exporter', 'whole spices wholesale India', 'ground spices supplier', 'black pepper cardamom exporter'],
     seoTitle: 'Indian Spices Exporter: Cumin & Chilli',
     seoDescription:
       'Whole and ground Indian spices including cumin, coriander, chilli, black pepper and cardamom. Tailored quotations by spice, grade, form and destination.',
   },
   {
     slug: 'moringa-powder',
-    category: 'plant-based-powders',
+    category: 'dehydrated-products',
     name: 'Moringa Powder',
     alsoKnownAs: 'Moringa leaf powder',
     summary: 'An ingredient for selected food, beverage and plant-based applications.',
@@ -216,13 +224,14 @@ export const PRODUCTS: Product[] = [
     confirmAtEnquiry: ['Grade', 'Processing details', 'Product specifications', 'Packaging', 'Quality documentation'],
     note: 'Product suitability and any permitted claims depend on the regulations of your destination market.',
     images: ['product-moringa-powder'],
+    keywords: ['best Indian dehydrated products', 'moringa leaf powder', 'moringa powder exporter India', 'moringa oleifera powder', 'bulk moringa powder supplier'],
     seoTitle: 'Moringa Leaf Powder Supplier India',
     seoDescription:
       'Moringa leaf powder for selected food, beverage and plant-based applications. Grade, processing details, specifications and documentation on enquiry.',
   },
   {
     slug: 'amla-powder',
-    category: 'plant-based-powders',
+    category: 'dehydrated-products',
     name: 'Amla Powder',
     alsoKnownAs: 'Indian gooseberry powder',
     summary: 'From the Indian gooseberry, with a long history in food and traditional preparations.',
@@ -235,6 +244,7 @@ export const PRODUCTS: Product[] = [
     confirmAtEnquiry: ['Intended use', 'Specifications', 'Packaging', 'Documentation'],
     note: 'Suitability depends on your intended use and the regulations that apply in your market.',
     images: ['product-amla-powder'],
+    keywords: ['best Indian dehydrated products', 'amla powder', 'Indian gooseberry powder', 'amla powder exporter India', 'dehydrated amla powder', 'bulk amla powder supplier'],
     seoTitle: 'Amla Powder Supplier (Indian Gooseberry)',
     seoDescription:
       'Amla powder from the Indian gooseberry for selected food, herbal and personal-care applications. Specifications, packaging and documentation on enquiry.',
@@ -252,6 +262,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Home décor retail', 'Gift and lifestyle stores', 'Hospitality interiors'],
     confirmAtEnquiry: ['Product photographs', 'Dimensions', 'Materials', 'Order quantities', 'Packing requirements'],
     images: ['product-handicraft-market', 'product-carved-wooden-box'],
+    keywords: ['Indian handicrafts exporter', 'brassware wholesale India', 'wooden handicrafts supplier', 'Indian home decor exporter'],
     seoTitle: 'Indian Handicrafts: Brassware & Wood',
     seoDescription:
       'Indian handicrafts for importers and retailers, including brassware, wooden articles, decorative pieces and textiles. Photographs and dimensions on request.',
@@ -270,6 +281,7 @@ export const PRODUCTS: Product[] = [
     confirmAtEnquiry: ['Designs and photographs', 'Dimensions', 'Wood, paints and finishes', 'Toy-safety requirements', 'Order quantities', 'Packing'],
     note: 'Toy-safety standards differ by destination market. We confirm the applicable requirements and documents with you before an order is placed.',
     images: ['product-wooden-blocks', 'product-wooden-toy-car'],
+    keywords: ['Indian wooden toys supplier', 'wooden toys wholesale', 'handmade wooden toys India', 'traditional toys exporter'],
     seoTitle: 'Indian Wooden Toys Supplier',
     seoDescription:
       'Traditional hand-painted Indian wooden toys, figurines and dolls for retailers and importers. Designs, finishes and toy-safety requirements confirmed per order.',
@@ -287,6 +299,7 @@ export const PRODUCTS: Product[] = [
     applications: ['Traditional designs', 'Contemporary designs', 'Boutique and wholesale ranges'],
     confirmAtEnquiry: ['Fabric composition', 'Weaving details', 'Dimensions', 'Colours', 'Care instructions', 'Order quantities'],
     images: ['product-saree-fabric'],
+    keywords: ['handloom sarees wholesale', 'Indian silk sarees exporter', 'cotton handloom sarees', 'handwoven sarees supplier'],
     seoTitle: 'Indian Handloom Sarees: Cotton & Silk',
     seoDescription:
       'Handwoven Indian sarees in cotton, silk and blended fabrics, traditional and contemporary. Fabric, weaving details and order quantities shared on request.',

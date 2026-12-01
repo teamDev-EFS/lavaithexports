@@ -128,7 +128,7 @@ function Heritage() {
 }
 
 const BENTO: Array<{ slug: CategorySlug; span: string; tall?: boolean }> = [
-  { slug: 'plant-based-powders', span: 'lg:col-span-7 lg:row-span-2', tall: true },
+  { slug: 'dehydrated-products', span: 'lg:col-span-7 lg:row-span-2', tall: true },
   { slug: 'spices-and-seasonings', span: 'lg:col-span-5' },
   { slug: 'agricultural-commodities-and-flours', span: 'lg:col-span-5' },
   { slug: 'indian-handicrafts', span: 'lg:col-span-6' },
@@ -143,7 +143,7 @@ function CategoryBento() {
           <div className="max-w-2xl">
             <h2 className="text-[2.5rem] leading-[1.08] md:text-[3.5rem]">Explore our product categories</h2>
             <p className="mt-5 text-lg leading-relaxed text-muted">
-              Agricultural products, traditional Indian spices, plant-based powders, handicrafts and handloom sarees for international buyers seeking
+              Agricultural products, traditional Indian spices, dehydrated products, handicrafts and handloom sarees for international buyers seeking
               a clear Indian origin and a dependable business approach.
             </p>
           </div>

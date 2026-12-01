@@ -18,6 +18,16 @@
 # Unknown URLs receive dist/404.html with a real 404 status.
 
 [[redirects]]
+  from = "/products/plant-based-powders/*"
+  to = "/products/dehydrated-products/:splat"
+  status = 301
+
+[[redirects]]
+  from = "/products/plant-based-powders"
+  to = "/products/dehydrated-products"
+  status = 301
+
+[[redirects]]
   from = "/index.html"
   to = "/"
   status = 301

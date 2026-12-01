@@ -45,7 +45,7 @@ export default function ProductDetail() {
         path={productPath(product)}
         image={image(product.images[0]).src}
         type="product"
-        keywords={[`${product.name} exporter India`, `${product.name} supplier`, `buy ${product.name.toLowerCase()} wholesale`, `${product.name} manufacturer India`, 'Lavaith Exports']}
+        keywords={[...product.keywords, `${product.name} supplier`, 'Lavaith Exports']}
         jsonLd={[
           breadcrumbLd(crumbs),
           productLd({ name: product.name, description: product.seoDescription, path: productPath(product), image: image(product.images[0]).src, category: category?.name ?? 'Indian exports' }),
@@ -165,6 +165,17 @@ export default function ProductDetail() {
                 </ul>
               </Reveal>
             </div>
+
+            <Reveal className="mt-12">
+              <h2 className="text-[1.75rem]">{product.category === 'dehydrated-products' ? 'Best Indian dehydrated products' : 'Popular search terms'}</h2>
+              <ul className="mt-5 flex flex-wrap gap-2">
+                {product.keywords.map((k) => (
+                  <li key={k} className="rounded-full bg-gold-100/70 px-4 py-2 text-sm font-medium text-gold-700 ring-1 ring-gold-400/30">
+                    {k}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
 
             <Reveal className="mt-12 rounded-[1.75rem] bg-navy-900 p-7 text-white md:p-9">
               <h2 className="text-[1.9rem] text-white">Agreed with you before order confirmation</h2>
