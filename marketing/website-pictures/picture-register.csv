@@ -1,0 +1,93 @@
+﻿No,First page,Where on that page,Picture role (what to change in code),Current image file,File sent to client,Places shown,Same photo as No.
+1,Home,"Top banner slideshow, slide 1 of 4 (Onion & garlic)",slide:1,hero-garlic-bulbs,No 01 - Home - Top banner slide 1.jpg,1,66 89
+2,Home,"Top banner slideshow, slide 2 of 4 (Spices & seasonings)",slide:2,hero-indian-spice-mounds,No 02 - Home - Top banner slide 2.jpg,1,8 46 52
+3,Home,"Top banner slideshow, slide 3 of 4 (Handloom sarees)",slide:3,hero-handloom-silk-sarees,No 03 - Home - Top banner slide 3.jpg,1,11 18 64 83
+4,Home,"Top banner slideshow, slide 4 of 4 (Global routes)",slide:4,hero-container-ship-at-sea,No 04 - Home - Top banner slide 4.jpg,1,
+5,Home,"“A heritage of the land. A vision for the world.” section, large photo",page:/:green-farmland-india,green-farmland-india,"No 05 - Home - Heritage section, large photo.jpg",1,70
+6,Home,"“A heritage of the land. A vision for the world.” section, small photo overlapping the large one (computer screens only)",page:/:onions-at-harvest,onions-at-harvest,"No 06 - Home - Heritage section, small photo.jpg",1,53 69
+7,Home,"“Explore our product categories” section, Plant-Based Powders card",category:plant-based-powders,red-onions-indian-market,No 07 - Category picture - Plant-Based Powders.jpg,6,13 26 67
+8,Home,"“Explore our product categories” section, Spices & Seasonings card",category:spices-and-seasonings,hero-indian-spice-mounds,No 08 - Category picture - Spices and Seasonings.jpg,6,2 46 52
+9,Home,"“Explore our product categories” section, Agricultural Commodities & Flours card",category:agricultural-commodities-and-flours,wheat-ears-at-sunset,No 09 - Category picture - Agricultural Commodities and Flours.jpg,6,16
+10,Home,"“Explore our product categories” section, Indian Handicrafts card",category:indian-handicrafts,potter-shaping-clay,No 10 - Category picture - Indian Handicrafts.jpg,6,22 82
+11,Home,"“Explore our product categories” section, Handloom Sarees card",category:handloom-sarees,hero-handloom-silk-sarees,No 11 - Category picture - Handloom Sarees.jpg,6,3 18 64 83
+12,Home,"“Why buyers choose Lavaith Exports” section, photo beside the list of reasons",page:/:grain-and-spice-sacks,grain-and-spice-sacks,No 12 - Home - Why buyers choose us.jpg,1,36
+13,Home,"“Products buyers ask us about” section, Dehydrated Onion Powder card",product:dehydrated-onion-powder:0,red-onions-indian-market,No 13 - Product - Dehydrated Onion Powder - main photo.jpg,14,7 26 67
+14,Home,"“Products buyers ask us about” section, Dehydrated Garlic Powder card",product:dehydrated-garlic-powder:0,dried-garlic-pieces,No 14 - Product - Dehydrated Garlic Powder - main photo.jpg,14,65
+15,Home,"“Products buyers ask us about” section, Turmeric (Haldi) card",product:turmeric:0,turmeric-powder-and-roots,No 15 - Product - Turmeric (Haldi) - main photo.jpg,5,73
+16,Home,"“Products buyers ask us about” section, Wheat card",product:wheat:0,wheat-ears-at-sunset,No 16 - Product - Wheat - main photo.jpg,6,9
+17,Home,"“Products buyers ask us about” section, Moringa Powder card",product:moringa-powder:0,moringa-leaf-powder,No 17 - Product - Moringa Powder - main photo.jpg,7,75
+18,Home,"“Products buyers ask us about” section, Handloom Sarees card",product:handloom-sarees:0,hero-handloom-silk-sarees,No 18 - Product - Handloom Sarees - main photo.jpg,4,3 11 64 83
+19,Home,"“Products buyers ask us about” section, Indian Spices card",product:indian-spices:0,indian-spice-market,No 19 - Product - Indian Spices - main photo.jpg,5,
+20,Home,"“Products buyers ask us about” section, Amla Powder card",product:amla-powder:0,amla-in-wicker-basket,No 20 - Product - Amla Powder - main photo.jpg,7,76
+21,Home,"“Products buyers ask us about” section, Wheat Flour (Atta) card",product:wheat-flour-atta:0,wheat-flour-in-bowl,No 21 - Product - Wheat Flour (Atta) - main photo.jpg,5,77
+22,Home,"“Products buyers ask us about” section, Indian Handicrafts card",product:indian-handicrafts:0,potter-shaping-clay,No 22 - Product - Indian Handicrafts - main photo.jpg,5,10 82
+23,Home,"“Products buyers ask us about” section, Wooden Toys card",product:wooden-toys:0,wooden-spinning-tops,No 23 - Product - Wooden Toys - main photo.jpg,5,79
+24,Home,"“Vedic Pooja, Astrology & Vastu” section, background photo behind the text",page:/:brass-oil-lamps,brass-oil-lamps,No 24 - Home - Vedic section background.jpg,1,86
+25,Home,"“Insights for importers” section, article card “How to write an export enquiry that gets an accurate quotation”",insight:how-to-write-an-export-enquiry-for-indian-ingredients,garlic-basket-market,No 25 - Article - Writing an export enquiry.jpg,6,54 68
+26,Home,"“Insights for importers” section, article card “Dehydrated onion and garlic: formats and what to specify”",insight:dehydrated-onion-and-garlic-formats-and-specifications,red-onions-indian-market,No 26 - Article - Dehydrated onion and garlic.jpg,6,7 13 67
+27,Home,"“Insights for importers” section, article card “FOB or CIF? Choosing shipment terms for your first order from India”",insight:fob-or-cif-shipment-terms-for-orders-from-india,container-port-cranes,No 27 - Article - FOB or CIF.jpg,5,39 41 87
+28,Home,"“Insights for importers” section, article card “Turmeric for importers: fingers, powder and curcumin”",insight:turmeric-for-importers-fingers-powder-and-curcumin,turmeric-fingers-and-powder,No 28 - Article - Turmeric for importers.jpg,3,50
+29,About Us,Top banner,page:/about:hero-golden-wheat-field,hero-golden-wheat-field,No 29 - About Us - Top banner.jpg,1,48
+30,About Us,"“Leadership” section, Director’s photo (Manohar Mahant)",page:/about:director-manohar-mahant,director-manohar-mahant,No 30 - About Us - Director photo.jpg,1,
+31,About Us,"“The values we work by” section, photo beside the values",page:/about:village-farmland,village-farmland,No 31 - About Us - Our values.jpg,1,34 90
+32,About Us,"“Vedic Pooja, Astrology & Vastu, offered separately” section",page:/about:ganesh-puja-setup,ganesh-puja-setup,No 32 - About Us - Vedic section.jpg,1,85
+33,Farms & Sourcing,Top banner,page:/farms-and-sourcing:farmland-at-sunrise,farmland-at-sunrise,No 33 - Farms and Sourcing - Top banner.jpg,1,72
+34,Farms & Sourcing,"“Rooted in the farmland of central India” section, photo beside the text",page:/farms-and-sourcing:village-farmland,village-farmland,No 34 - Farms and Sourcing - Rooted in central India.jpg,1,31 90
+35,Farms & Sourcing,"“Three ways our products reach you” section, card “Grown on our family’s land”",page:/farms-and-sourcing:wheat-field-aerial,wheat-field-aerial,No 35 - Farms and Sourcing - Grown on our family's land.jpg,1,47 71
+36,Farms & Sourcing,"“Three ways our products reach you” section, card “From partner farmers and processors”",page:/farms-and-sourcing:grain-and-spice-sacks,grain-and-spice-sacks,No 36 - Farms and Sourcing - From partner farmers.jpg,1,12
+37,Farms & Sourcing,"“Three ways our products reach you” section, card “Made by India’s artisans”",page:/farms-and-sourcing:painted-wooden-toys,painted-wooden-toys,No 37 - Farms and Sourcing - Made by India's artisans.jpg,1,78
+38,Quality & Compliance,Top banner,page:/quality-and-compliance:spices-on-spoons-marble,spices-on-spoons-marble,No 38 - Quality and Compliance - Top banner.jpg,1,74
+39,Quality & Compliance,"“Documents we coordinate” section, photo beside the list",page:/quality-and-compliance:container-port-cranes,container-port-cranes,No 39 - Quality and Compliance - Documents we coordinate.jpg,1,27 41 87
+40,Export Services,Top banner,page:/export-services:container-port-aerial,container-port-aerial,No 40 - Export Services - Top banner.jpg,1,88
+41,Export Services,"“How an enquiry becomes a shipment” section, photo beside the steps",page:/export-services:container-port-cranes,container-port-cranes,No 41 - Export Services - From enquiry to shipment.jpg,1,27 39 87
+42,"Vedic Pooja, Astrology & Vastu",Top banner,page:/culture-and-vedic-services:havan-ceremony,havan-ceremony,No 42 - Vedic Services - Top banner.jpg,1,84
+43,"Vedic Pooja, Astrology & Vastu",“Vedic Pooja Services” card,page:/culture-and-vedic-services:priest-performing-havan,priest-performing-havan,No 43 - Vedic Services - Vedic Pooja Services.jpg,1,
+44,"Vedic Pooja, Astrology & Vastu",“Vedic Astrology Consultations” card,page:/culture-and-vedic-services:celestial-globe,celestial-globe,No 44 - Vedic Services - Vedic Astrology Consultations.jpg,1,
+45,"Vedic Pooja, Astrology & Vastu",“Vastu Guidance” card,page:/culture-and-vedic-services:compass-on-india-map,compass-on-india-map,No 45 - Vedic Services - Vastu Guidance.jpg,1,
+46,Products (all products),Top banner,page:/products:hero-indian-spice-mounds,hero-indian-spice-mounds,No 46 - Products - Top banner.jpg,1,2 8 52
+47,Products › Agricultural Commodities & Flours › Wheat,Product photo 2 of 3 (thumbnail under the main photo),product:wheat:1,wheat-field-aerial,No 47 - Product - Wheat - photo 2.jpg,1,35 71
+48,Products › Agricultural Commodities & Flours › Wheat,Product photo 3 of 3 (thumbnail under the main photo),product:wheat:2,hero-golden-wheat-field,No 48 - Product - Wheat - photo 3.jpg,1,29
+49,Products › Agricultural Commodities & Flours › Wheat Flour (Atta),Product photo 2 of 2 (thumbnail under the main photo),product:wheat-flour-atta:1,chapati-on-tava,No 49 - Product - Wheat Flour (Atta) - photo 2.jpg,1,
+50,Products › Spices & Seasonings › Turmeric (Haldi),Product photo 2 of 2 (thumbnail under the main photo),product:turmeric:1,turmeric-fingers-and-powder,No 50 - Product - Turmeric (Haldi) - photo 2.jpg,1,28
+51,Products › Spices & Seasonings › Indian Spices,Product photo 2 of 3 (thumbnail under the main photo),product:indian-spices:1,whole-spices-flat-lay,No 51 - Product - Indian Spices - photo 2.jpg,1,
+52,Products › Spices & Seasonings › Indian Spices,Product photo 3 of 3 (thumbnail under the main photo),product:indian-spices:2,hero-indian-spice-mounds,No 52 - Product - Indian Spices - photo 3.jpg,1,2 8 46
+53,Products › Plant-Based Powders › Dehydrated Onion Powder,Product photo 2 of 2 (thumbnail under the main photo),product:dehydrated-onion-powder:1,onions-at-harvest,No 53 - Product - Dehydrated Onion Powder - photo 2.jpg,1,6 69
+54,Products › Plant-Based Powders › Dehydrated Garlic Powder,Product photo 2 of 3 (thumbnail under the main photo),product:dehydrated-garlic-powder:1,garlic-basket-market,No 54 - Product - Dehydrated Garlic Powder - photo 2.jpg,1,25 68
+55,Products › Plant-Based Powders › Dehydrated Garlic Powder,Product photo 3 of 3 (thumbnail under the main photo),product:dehydrated-garlic-powder:2,garlic-bulbs-rustic,No 55 - Product - Dehydrated Garlic Powder - photo 3.jpg,1,
+56,Products › Plant-Based Powders › Moringa Powder,Product photo 2 of 2 (thumbnail under the main photo),product:moringa-powder:1,moringa-tree-leaves,No 56 - Product - Moringa Powder - photo 2.jpg,1,
+57,Products › Plant-Based Powders › Amla Powder,Product photo 2 of 3 (thumbnail under the main photo),product:amla-powder:1,amla-freshly-picked-bowl,No 57 - Product - Amla Powder - photo 2.jpg,1,
+58,Products › Plant-Based Powders › Amla Powder,Product photo 3 of 3 (thumbnail under the main photo),product:amla-powder:2,amla-indian-gooseberry,No 58 - Product - Amla Powder - photo 3.jpg,1,
+59,Products › Indian Handicrafts › Indian Handicrafts,Product photo 2 of 4 (thumbnail under the main photo),product:indian-handicrafts:1,brass-bells-handicraft,No 59 - Product - Indian Handicrafts - photo 2.jpg,1,81
+60,Products › Indian Handicrafts › Indian Handicrafts,Product photo 3 of 4 (thumbnail under the main photo),product:indian-handicrafts:2,handmade-clay-pots,No 60 - Product - Indian Handicrafts - photo 3.jpg,1,
+61,Products › Indian Handicrafts › Indian Handicrafts,Product photo 4 of 4 (thumbnail under the main photo),product:indian-handicrafts:3,pottery-hands-monochrome,No 61 - Product - Indian Handicrafts - photo 4.jpg,1,
+62,Products › Indian Handicrafts › Wooden Toys,Product photo 2 of 3 (thumbnail under the main photo),product:wooden-toys:1,wooden-toy-vehicles,No 62 - Product - Wooden Toys - photo 2.jpg,1,80
+63,Products › Indian Handicrafts › Wooden Toys,Product photo 3 of 3 (thumbnail under the main photo),product:wooden-toys:2,wooden-elephant-toy,No 63 - Product - Wooden Toys - photo 3.jpg,1,
+64,Gallery,Top banner,page:/gallery:hero-handloom-silk-sarees,hero-handloom-silk-sarees,No 64 - Gallery - Top banner.jpg,1,3 11 18 83
+65,Gallery,Gallery photo 1 of 22: “Garlic pieces” (Onion & garlic),gallery:1,dried-garlic-pieces,No 65 - Gallery - photo 1 - Garlic pieces.jpg,1,14
+66,Gallery,Gallery photo 2 of 22: “Whole garlic bulbs” (Onion & garlic),gallery:2,hero-garlic-bulbs,No 66 - Gallery - photo 2 - Whole garlic bulbs.jpg,1,1 89
+67,Gallery,Gallery photo 3 of 22: “Fresh red onions” (Onion & garlic),gallery:3,red-onions-indian-market,No 67 - Gallery - photo 3 - Fresh red onions.jpg,1,7 13 26
+68,Gallery,Gallery photo 4 of 22: “Garlic at market” (Onion & garlic),gallery:4,garlic-basket-market,No 68 - Gallery - photo 4 - Garlic at market.jpg,1,25 54
+69,Gallery,Gallery photo 5 of 22: “Onions at harvest” (Fields & farming),gallery:5,onions-at-harvest,No 69 - Gallery - photo 5 - Onions at harvest.jpg,1,6 53
+70,Gallery,Gallery photo 6 of 22: “Farmland in rural India” (Fields & farming),gallery:6,green-farmland-india,No 70 - Gallery - photo 6 - Farmland in rural India.jpg,1,5
+71,Gallery,Gallery photo 7 of 22: “Ripe wheat from above” (Fields & farming),gallery:7,wheat-field-aerial,No 71 - Gallery - photo 7 - Ripe wheat from above.jpg,1,35 47
+72,Gallery,Gallery photo 8 of 22: “Fields at sunrise” (Fields & farming),gallery:8,farmland-at-sunrise,No 72 - Gallery - photo 8 - Fields at sunrise.jpg,1,33
+73,Gallery,Gallery photo 9 of 22: “Turmeric root and powder” (Spices & ingredients),gallery:9,turmeric-powder-and-roots,No 73 - Gallery - photo 9 - Turmeric root and powder.jpg,1,15
+74,Gallery,Gallery photo 10 of 22: “Ground Indian spices” (Spices & ingredients),gallery:10,spices-on-spoons-marble,No 74 - Gallery - photo 10 - Ground Indian spices.jpg,1,38
+75,Gallery,Gallery photo 11 of 22: “Moringa leaf powder” (Spices & ingredients),gallery:11,moringa-leaf-powder,No 75 - Gallery - photo 11 - Moringa leaf powder.jpg,1,17
+76,Gallery,"Gallery photo 12 of 22: “Amla, the Indian gooseberry” (Spices & ingredients)",gallery:12,amla-in-wicker-basket,"No 76 - Gallery - photo 12 - Amla, the Indian gooseberry.jpg",1,20
+77,Gallery,Gallery photo 13 of 22: “Wheat flour (atta)” (Spices & ingredients),gallery:13,wheat-flour-in-bowl,No 77 - Gallery - photo 13 - Wheat flour (atta).jpg,1,21
+78,Gallery,Gallery photo 14 of 22: “Hand-painted wooden figures” (Crafts & toys),gallery:14,painted-wooden-toys,No 78 - Gallery - photo 14 - Hand-painted wooden figures.jpg,1,37
+79,Gallery,Gallery photo 15 of 22: “Handmade wooden spinning tops” (Crafts & toys),gallery:15,wooden-spinning-tops,No 79 - Gallery - photo 15 - Handmade wooden spinning tops.jpg,1,23
+80,Gallery,Gallery photo 16 of 22: “Wooden toy vehicles” (Crafts & toys),gallery:16,wooden-toy-vehicles,No 80 - Gallery - photo 16 - Wooden toy vehicles.jpg,1,62
+81,Gallery,Gallery photo 17 of 22: “Handcrafted brass bells” (Crafts & toys),gallery:17,brass-bells-handicraft,No 81 - Gallery - photo 17 - Handcrafted brass bells.jpg,1,59
+82,Gallery,Gallery photo 18 of 22: “Shaping clay on the wheel” (Crafts & toys),gallery:18,potter-shaping-clay,No 82 - Gallery - photo 18 - Shaping clay on the wheel.jpg,1,10 22
+83,Gallery,Gallery photo 19 of 22: “Handwoven silk sarees” (Crafts & toys),gallery:19,hero-handloom-silk-sarees,No 83 - Gallery - photo 19 - Handwoven silk sarees.jpg,1,3 11 18 64
+84,Gallery,Gallery photo 20 of 22: “Havan ceremony” (Vedic services),gallery:20,havan-ceremony,No 84 - Gallery - photo 20 - Havan ceremony.jpg,1,42
+85,Gallery,Gallery photo 21 of 22: “Ganesh puja” (Vedic services),gallery:21,ganesh-puja-setup,No 85 - Gallery - photo 21 - Ganesh puja.jpg,1,32
+86,Gallery,Gallery photo 22 of 22: “Brass oil lamps” (Vedic services),gallery:22,brass-oil-lamps,No 86 - Gallery - photo 22 - Brass oil lamps.jpg,1,24
+87,Contact Us,Top banner,page:/contact:container-port-cranes,container-port-cranes,No 87 - Contact Us - Top banner.jpg,1,27 39 41
+88,Request a Quote,Top banner,page:/request-a-quote:container-port-aerial,container-port-aerial,No 88 - Request a Quote - Top banner.jpg,1,40
+89,"Site-wide (top menu, logo, link preview)","Top menu › Products drop-down (desktop), picture beside the product list",menu:products,hero-garlic-bulbs,No 89 - Top menu - Products drop-down.jpg,1,1 66
+90,"Site-wide (top menu, logo, link preview)","Top menu › Company drop-down (desktop), small picture",menu:company,village-farmland,No 90 - Top menu - Company drop-down.jpg,1,31 34
+91,"Site-wide (top menu, logo, link preview)",Company logo (top of every page and in the footer),brand:logo,brand:lavaith-logo,No 91 - Company logo.png,1,
+92,"Site-wide (top menu, logo, link preview)","Link preview picture (shown when the website link is shared on WhatsApp, LinkedIn, Facebook)",brand:share,brand:og-image,No 92 - Link preview picture.jpg,1,

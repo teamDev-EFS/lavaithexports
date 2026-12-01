@@ -63,7 +63,7 @@ export const CATEGORIES: Category[] = [
   },
   {
     slug: 'dehydrated-products',
-    name: 'Dehydration Products',
+    name: 'Dehydrated Products',
     short: 'Dehydrated onion, garlic, moringa and amla',
     intro:
       'The best Indian dehydrated products: dehydrated onion and garlic powders, moringa leaf powder and amla powder in convenient ingredient formats for food processing and selected applications.',
